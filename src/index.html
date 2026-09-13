@@ -5,451 +5,135 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Beton Lighting</title>
-<link rel="icon" href="favicons/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
-<link rel="apple-touch-icon" href="favicons/apple-touch-icon.png">
-    <meta property="og:title" content="Beton Lighting | Premier Architectural Lighting Manufacturer in Surat, Gujarat"/>
-    <meta property="og:description" content="Beton Lighting is a leading architectural lighting manufacturer in Surat, Gujarat. We specialize in high-quality, eternal lighting solutions for commercial and residential projects."/>
-    <meta property="og:type" content="website"/>
-    <meta property="og:url" content="https://www.betonlighting.com/"/>
-    <meta property="og:image" content="https://www.betonlighting.com/assets/Beton_logo.webp"/>
-    <meta property="og:locale" content="en_IN"/>
-<link rel="stylesheet" href="styles.css">
-<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<style>
-        :root {
-            --bg-cream: #FEFEFE;
-            --border-neutral: rgba(19, 64, 149, 0.15);
-            --text-primary: #134095; --accent-orange: #EF7F1A;
-            --text-secondary: #737373;
-        }
+<link href="favicons/favicon.ico" rel="icon" sizes="any"/>
+<link href="favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="favicons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="Beton Lighting | Premier Architectural Lighting Manufacturer in Surat, Gujarat" property="og:title"/>
+<meta content="Beton Lighting is a leading architectural lighting manufacturer in Surat, Gujarat. We specialize in high-quality, eternal lighting solutions for commercial and residential projects." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://www.betonlighting.com/" property="og:url"/>
+<meta content="https://www.betonlighting.com/assets/Beton_logo.webp" property="og:image"/>
+<meta content="en_IN" property="og:locale"/>
 
-        body {
-            font-family: 'Montserrat', sans-serif;
-            color: var(--text-primary);
-            background-color: var(--bg-cream);
-            overflow-x: hidden;
-        }
+<script defer="" src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
 
-        .font-serif {
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        .image-grayscale {
-            transform: scale(1);
-            transition: transform 10s cubic-bezier(0.4, 0, 0.2, 1), opacity 10s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            animation: fadeIn 1.2s ease forwards;
-        }
-
-        @keyframes fadeIn {
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .stagger-1 { animation-delay: 0.2s; }
-        .stagger-2 { animation-delay: 0.4s; }
-        .stagger-3 { animation-delay: 0.6s; }
-
-        .underline-hover {
-            position: relative;
-        }
-
-        .underline-hover::after {
-            content: '';
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 0;
-            height: 1px;
-            background: currentColor;
-            transition: width 0.3s ease;
-        }
-
-        .underline-hover:hover::after {
-            width: 100%;
-        }
-        .underline-hover:hover {
-            color: #EF7F1A;
-        }
-
-        .vertical-text {
-            writing-mode: vertical-rl;
-        }
-
-        .home-hero {
-            height: auto;
-            min-height: calc(100svh - 80px);
-        }
-
-        .home-hero-media {
-            min-height: 360px;
-        }
-
-        .home-hero-copy {
-            min-width: 0;
-        }
-
-        .home-hero-title {
-            font-size: clamp(2.55rem, 4.7vw, 4.75rem);
-            line-height: 1.04;
-            overflow-wrap: normal;
-        }
-
-        .home-hero-copy p {
-            max-width: 36rem;
-            overflow-wrap: normal;
-            word-break: normal;
-        }
-
-        .home-hero-actions a {
-            min-height: 52px;
-            min-width: 0;
-            width: 100%;
-        }
-
-        @media (min-width: 1024px) {
-            .home-hero {
-                display: grid;
-                grid-template-columns: minmax(0, 58%) minmax(420px, 42%);
-            }
-
-            .home-hero-media,
-            .home-hero-copy {
-                width: auto !important;
-            }
-
-            .home-hero-copy {
-                padding-inline: clamp(2.5rem, 4vw, 4.5rem);
-            }
-
-            .home-hero-actions {
-                display: grid;
-                grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-                gap: 12px;
-            }
-
-            .home-hero-actions a {
-                width: auto;
-            }
-        }
-
-        @media (min-width: 1024px) and (max-width: 1280px) {
-            .home-hero {
-                grid-template-columns: minmax(0, 56%) minmax(440px, 44%);
-            }
-
-            .home-hero-title {
-                font-size: clamp(2.7rem, 4.4vw, 3.75rem);
-            }
-
-            .home-hero-copy {
-                padding-inline: clamp(2rem, 3vw, 3rem);
-            }
-        }
-
-        @media (max-width: 1023px) {
-            .home-hero {
-                min-height: 0;
-            }
-
-            .home-hero-media {
-                min-height: 340px;
-                height: 58svh;
-                max-height: 560px;
-            }
-
-            .home-hero-copy {
-                padding-block: 3rem;
-            }
-
-            .home-hero-title {
-                font-size: clamp(2.2rem, 10vw, 3.25rem);
-                line-height: 1.08;
-            }
-        }
-
-        @media (max-width: 430px) {
-            .home-hero-media {
-                min-height: 310px;
-                height: 52svh;
-            }
-
-            .home-hero-copy {
-                padding-inline: 1.25rem;
-                padding-block: 2.5rem;
-            }
-
-            .home-hero-copy p {
-                max-width: 100%;
-                font-size: 16px;
-                line-height: 1.68;
-            }
-
-            .home-hero-title {
-                font-size: clamp(2.15rem, 10vw, 2.65rem);
-            }
-        }
-
-        @media (max-width: 767px) {
-            html,
-            body {
-                overflow-x: hidden !important;
-            }
-
-            .beton-sticky-enquiry {
-                display: flex !important;
-                left: 8px !important;
-                right: 8px !important;
-                width: auto !important;
-                max-width: none !important;
-                padding-left: 0 !important;
-                padding-right: 0 !important;
-                box-sizing: border-box;
-            }
-
-            .beton-sticky-enquiry a {
-                flex: 1 1 0 !important;
-                width: auto !important;
-                max-width: none !important;
-                min-width: 0 !important;
-                overflow: hidden;
-            }
-
-            .beton-sticky-enquiry a span {
-                min-width: 0;
-                overflow-wrap: normal;
-                word-break: normal;
-                white-space: normal;
-            }
-
-            .beton-sticky-enquiry .primary {
-                justify-content: flex-start !important;
-                padding-left: 18px !important;
-            }
-        }
-
-        /* ---------------------------------------------------- */
-        /* Option 2: Premium Monochrome Glassmorphism Hover     */
-        /* ---------------------------------------------------- */
-        .category-label {
-            transition: background 0.6s cubic-bezier(0.25, 1, 0.5, 1), 
-                        backdrop-filter 0.6s cubic-bezier(0.25, 1, 0.5, 1), 
-                        border-color 0.6s cubic-bezier(0.25, 1, 0.5, 1), 
-                        box-shadow 0.6s cubic-bezier(0.25, 1, 0.5, 1);
-        }
-        
-        .category-label h4, 
-        .category-label span {
-            transition: color 0.4s ease;
-        }
-
-        .group:hover .category-label {
-            background: rgba(255, 255, 255, 0.15) !important;
-            backdrop-filter: blur(25px) !important;
-            -webkit-backdrop-filter: blur(25px) !important;
-            border-color: rgba(255, 255, 255, 0.4) !important;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), 
-                        inset 0 1px 1px rgba(255, 255, 255, 0.3) !important;
-        }
-
-        .group:hover .category-label h4 {
-            color: #FEFEFE !important;
-        }
-
-        .group:hover .category-label span {
-            color: #FEFEFE !important;
-        }
-    </style>
-</head>
-<body>
-<div class="beton-page-root max-w-[1440px] mx-auto relative min-h-screen bg-[#FEFEFE]"><header class="sticky top-0 z-50 bg-[#FEFEFE]/95 backdrop-blur-sm border-b border-[#134095]/15 h-20 flex items-center px-8 lg:px-16 justify-between">
-<div class="flex-1">
-<a class="flex items-center" href="index.html"><img alt="Beton" class="h-12 object-contain" src="Beton_logo.webp" onerror="this.onerror=null; this.src='Beton_logo.jpg';"/></a>
-</div>
-<nav class="hidden lg:flex items-center gap-8 flex-none">
-<a class="text-[10px] uppercase tracking-[0.2em] font-medium text-[#EF7F1A] italic transition-colors" href="index.html">Home</a>
-<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="about.html">About</a>
-<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="products.html">Products</a>
-<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="applications.html">Applications</a>
-<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="projects.html">Projects</a>
-<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="resources.html">Resources</a>
-</nav>
-<div class="flex-1 hidden lg:flex justify-end items-center gap-6">
-<a class="px-5 py-2 border border-[#EF7F1A] text-[#EF7F1A] text-[10px] uppercase tracking-[0.2em] hover:bg-[#EF7F1A] hover:text-white transition-colors duration-500" href="contact.html">Contact Us</a>
-</div>
-<!-- Mobile Hamburger Icon -->
-<div class="flex-1 flex lg:hidden justify-end items-center">
-<button class="text-2xl text-[#134095] focus:outline-none" id="mobile-menu-btn"  aria-label="Open Menu">
-<iconify-icon class="pointer-events-none" icon="heroicons:bars-3-20-solid"></iconify-icon>
-</button>
-</div>
+<link href="styles.css" rel="stylesheet"/><link rel="stylesheet" href="editorial.css"/>
+<script defer src="site-ui.js"></script><script src="home-collection.js" type="module"></script></head>
+<body class="beton-site" data-page="index">
+<div class="editorial-site-shell"><a class="skip-link" href="#main-content">Skip to content</a>
+<header class="editorial-header">
+<a aria-label="Beton — Home" class="editorial-logo" href="index.html"><img alt="Beton" decoding="async" height="2186" src="Beton_logo.webp" width="2386"/></a>
+<nav aria-label="Primary" class="editorial-primary-nav"><a href="products.html">Products</a><a href="applications.html">Applications</a><a href="projects.html">Projects</a></nav>
+<div class="editorial-header-actions"><a class="header-contact" href="contact.html">Contact Us <span aria-hidden="true">↗</span></a><button aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" class="editorial-menu-toggle" type="button"><span>Menu</span><span aria-hidden="true" class="menu-mark"></span></button></div>
 </header>
+<dialog aria-labelledby="menu-title" class="editorial-menu" id="site-menu">
+<div class="menu-top"><span id="menu-title">Explore Beton</span><button aria-label="Close menu" class="menu-close" type="button">Close <span aria-hidden="true">×</span></button></div>
+<nav aria-label="All pages" class="menu-links"><a href="products.html"><span>01</span>Products</a><a href="applications.html"><span>02</span>Applications</a><a href="projects.html"><span>03</span>Projects</a><a href="about.html"><span>04</span>About</a><a href="resources.html"><span>05</span>Resources</a><a href="professionals.html"><span>06</span>For Professionals</a><a href="contact.html"><span>07</span>Contact Us</a><a href="index.html"><span>08</span>Home</a></nav>
+<div class="menu-bottom"><p>Lighting Beyond Eternity.</p><a href="mailto:info@betonlighting.com">info@betonlighting.com</a></div>
+</dialog>
 <!-- Mobile Menu Overlay -->
-<div class="fixed inset-0 bg-[#FEFEFE]/95 backdrop-blur-md z-[100] flex flex-col justify-center items-center opacity-0 pointer-events-none transition-opacity duration-300" id="mobile-menu-overlay">
-<button class="absolute top-6 right-8 text-3xl text-[#134095] focus:outline-none" id="mobile-menu-close" aria-label="Close Menu">
-<iconify-icon icon="heroicons:x-mark-20-solid"></iconify-icon>
-</button>
-<div class="flex flex-col items-center gap-8 text-center">
-<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors text-[#EF7F1A] italic" href="index.html">Home</a>
-<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="about.html">About</a>
-<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="products.html">Products</a>
-<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="applications.html">Applications</a>
-<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="projects.html">Projects</a>
-<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="resources.html">Resources</a>
-<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" style="display: none;" href="professionals.html">For Professionals</a>
-<a class="mt-4 px-8 py-3 border border-[#EF7F1A] text-[#EF7F1A] text-sm uppercase tracking-[0.2em] hover:bg-[#EF7F1A] hover:text-white transition-colors duration-500" href="contact.html">Contact Us</a>
-</div>
-</div>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        const btn = document.getElementById('mobile-menu-btn');
-        const close = document.getElementById('mobile-menu-close');
-        const overlay = document.getElementById('mobile-menu-overlay');
-        
-        if(btn && close && overlay) {
-            btn.addEventListener('click', () => {
-                overlay.classList.remove('opacity-0', 'pointer-events-none');
-                overlay.classList.add('opacity-100', 'pointer-events-auto');
-                document.body.style.overflow = 'hidden';
-            });
-            close.addEventListener('click', () => {
-                overlay.classList.remove('opacity-100', 'pointer-events-auto');
-                overlay.classList.add('opacity-0', 'pointer-events-none');
-                document.body.style.overflow = '';
-            });
-        }
-    });
-</script>
+
+
 <!-- HERO SECTION -->
-<section class="home-hero flex flex-col lg:flex-row border-b border-[var(--border-neutral)]">
-<div class="home-hero-media lg:w-2/3 relative overflow-hidden group">
-<img alt="Architectural Lighting" class="w-full h-full object-cover image-grayscale" loading="lazy" src="assets/images/site/landing-page-beton2.jpeg"/>
-<div class="absolute bottom-8 left-8 text-[10px] tracking-[0.3em] uppercase text-white/80 font-medium">
-                    Fig 1.0 — Linear Architectural Integration
-                </div>
+<main id="main-content" tabindex="-1"><section class="editorial-hero"><div class="hero-heading">
+<span class="eyebrow">Lighting Beyond Eternity</span>
+<h1 class="editorial-display">Precision Architectural Lighting.</h1>
+
+
 </div>
-<div class="home-hero-copy lg:w-1/3 flex flex-col justify-center px-6 md:px-12 lg:px-16 border-l border-[var(--border-neutral)] bg-white">
-<span class="text-[10px] uppercase tracking-[0.4em] text-[#134095]/90 mb-6 block fade-in">Lighting Beyond Eternity</span>
-<h1 class="home-hero-title text-4xl md:text-5xl lg:text-6xl font-serif leading-[1.1] mb-8 fade-in stagger-1">
-                    Precision <br/><em class="italic font-light text-[#EF7F1A]">Architectural</em><br/>Lighting.
-</h1>
-<p class="text-sm text-neutral-600 leading-relaxed mb-10 fade-in stagger-2">
-                    Premium architectural lighting for homes, studios, showrooms, offices, and hospitality spaces. Designed with in-house assembly, testing, and quality control in Gujarat.
-                </p>
-<div class="home-hero-actions flex flex-col gap-3 fade-in stagger-3">
-    <a class="flex items-center justify-center gap-3 px-5 py-4 bg-[#EF7F1A] text-white text-[10px] uppercase tracking-[0.12em] lg:tracking-[0.2em] font-semibold group hover:bg-[#D96F16] transition-colors w-full" href="https://maps.app.goo.gl/JLtPKETxD4c3Cwkz6" target="_blank" rel="noopener noreferrer">
-        Visit Showroom
-        <iconify-icon class="group-hover:translate-x-1 transition-transform duration-300 flex-shrink-0" icon="lucide:map-pin"></iconify-icon>
-    </a>
-    <a class="flex items-center justify-center gap-3 px-5 py-4 border border-[var(--border-neutral)] text-[var(--text-primary)] text-[10px] uppercase tracking-[0.12em] lg:tracking-[0.2em] font-semibold group hover:bg-neutral-50 transition-colors w-full" href="products.html">
+<figure class="hero-media">
+<picture><source height="960" media="(max-width: 767px)" sizes="calc(100vw - 32px)" srcset="assets/images/editorial/hero-mobile-480.webp 480w, assets/images/editorial/hero-mobile-800.webp 800w" width="800"/><img alt="Architectural lighting in a residential living and dining space" class="" decoding="async" fetchpriority="high" height="917" loading="eager" sizes="(min-width: 1024px) 60vw, 100vw" src="assets/images/editorial/hero-wide-1440.webp" srcset="assets/images/editorial/hero-wide-960.webp 960w, assets/images/editorial/hero-wide-1440.webp 1440w" width="1440"/></picture>
+<figcaption class="image-caption">
+                    Fig 1.0 — Linear Architectural Integration
+                </figcaption>
+</figure>
+
+<div class="hero-actions"><a class="editorial-link" href="products.html">
         Explore Collection
         <iconify-icon class="group-hover:translate-x-1 transition-transform duration-300 flex-shrink-0" icon="lucide:arrow-right"></iconify-icon>
-    </a>
-</div>
-</div>
-</section>
-<!-- MISSION OVERVIEW -->
-<section class="py-12 md:py-24 px-8 lg:px-16 border-b border-[var(--border-neutral)] flex flex-col lg:flex-row gap-16">
-<div class="lg:w-1/4">
-<span class="text-[10px] uppercase tracking-[0.4em] text-[#134095]/90">The Beton Ethos</span>
-</div>
-<div class="lg:w-3/4">
-<h2 class="text-3xl lg:text-4xl font-serif leading-snug max-w-4xl">
-                    At Beton, we believe lighting is more than illumination - it is an <em class="italic text-[#EF7F1A]">essential part of architecture</em> that shapes experiences, enhances spaces, and brings ideas to life. Our precision-engineered solutions seamlessly combine aesthetics with uncompromising performance.
-                </h2>
-</div>
-</section>
-<!-- SHOP BY SPACE -->
-<section class="home-applications border-b border-[var(--border-neutral)]">
-<div class="home-applications-intro flex border-b border-[var(--border-neutral)]">
+</a>
+<a class="editorial-link" href="https://maps.app.goo.gl/JLtPKETxD4c3Cwkz6" rel="noopener noreferrer" target="_blank">
+        Visit Showroom
+        <iconify-icon class="group-hover:translate-x-1 transition-transform duration-300 flex-shrink-0" icon="lucide:map-pin"></iconify-icon>
+</a>
+
+</div><p class="hero-description">
+                    Premium architectural lighting for homes, studios, showrooms, offices, and hospitality spaces. Designed with in-house assembly, testing, and quality control in Gujarat.
+                </p></section><section class="editorial-applications editorial-section">
+<div class="section-heading">
 <div class="home-applications-label w-full lg:w-1/4 p-4 lg:p-8 border-r border-[var(--border-neutral)] flex items-end">
-<h3 class="text-[10px] uppercase tracking-[0.3em] font-semibold">Application Spheres</h3>
+<h2 class="text-[10px] uppercase tracking-[0.3em] font-semibold">Application Spheres</h2>
 </div>
 <div class="home-applications-copy w-full lg:w-3/4 p-4 lg:p-8">
 <p class="text-xs text-[#134095]/90 max-w-md">Our products are designed to meet the rigorous demands of specialized environments, from residential sanctuaries to institutional benchmarks.</p>
 </div>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+<div class="application-editorial-grid">
 <!-- Space Category -->
-<a class="group relative aspect-[4/5] border-r border-b border-black/10 overflow-hidden" href="applications.html#residential" id="space-res">
-<img class="absolute inset-0 w-full h-full object-cover image-grayscale opacity-85 group-hover:opacity-100 transform group-hover:scale-110" loading="lazy" src="assets/images/applications/residential-living.jpg"/>
-<div class="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-all duration-[10000ms] pointer-events-none"></div>
-<div class="category-label absolute bottom-0 left-0 w-[190px] md:w-[240px] bg-white border-t border-r border-[#134095]/20 p-3 px-5 flex items-center gap-3 z-10">
-<span class="text-[12px] uppercase tracking-[0.2em] font-bold text-[#EF7F1A] shrink-0">01</span>
-<h4 class="text-2xl font-serif text-[#134095] whitespace-nowrap">Residential</h4>
+<a class="application-entry" href="applications.html#residential" id="space-res">
+<img alt="Residential lighting application" class="" decoding="async" height="1223" loading="lazy" src="assets/images/applications/residential-living.jpg" width="1920"/>
+
+<div class="application-caption">
+<span class="">01</span>
+<h4 class="">Residential</h4>
 </div>
 </a>
-<a class="group relative aspect-[4/5] border-r border-b border-black/10 overflow-hidden" href="applications.html#commercial" id="space-com">
-<img class="absolute inset-0 w-full h-full object-cover image-grayscale opacity-85 group-hover:opacity-100 transform group-hover:scale-110" loading="lazy" src="assets/images/applications/commercial-showroom.jpg"/>
-<div class="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-all duration-[10000ms] pointer-events-none"></div>
-<div class="category-label absolute bottom-0 left-0 w-[190px] md:w-[240px] bg-white border-t border-r border-[#134095]/20 p-3 px-5 flex items-center gap-3 z-10">
-<span class="text-[12px] uppercase tracking-[0.2em] font-bold text-[#EF7F1A] shrink-0">02</span>
-<h4 class="text-2xl font-serif text-[#134095] whitespace-nowrap">Commercial</h4>
+<a class="application-entry" href="applications.html#commercial" id="space-com">
+<img alt="Commercial lighting application" class="" decoding="async" height="854" loading="lazy" src="assets/images/applications/commercial-showroom.jpg" width="1280"/>
+
+<div class="application-caption">
+<span class="">02</span>
+<h4 class="">Commercial</h4>
 </div>
 </a>
-<a class="group relative aspect-[4/5] border-b border-black/10 overflow-hidden" href="applications.html#office" id="space-off">
-<img class="absolute inset-0 w-full h-full object-cover image-grayscale opacity-85 group-hover:opacity-100 transform group-hover:scale-110" loading="lazy" src="assets/images/applications/office-cabin.jpg"/>
-<div class="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-all duration-[10000ms] pointer-events-none"></div>
-<div class="category-label absolute bottom-0 left-0 w-[190px] md:w-[240px] bg-white border-t border-r border-[#134095]/20 p-3 px-5 flex items-center gap-3 z-10">
-<span class="text-[12px] uppercase tracking-[0.2em] font-bold text-[#EF7F1A] shrink-0">03</span>
-<h4 class="text-2xl font-serif text-[#134095] whitespace-nowrap">Office</h4>
+<a class="application-entry" href="applications.html#office" id="space-off">
+<img alt="Office lighting application" class="" decoding="async" height="854" loading="lazy" src="assets/images/applications/office-cabin.jpg" width="1280"/>
+
+<div class="application-caption">
+<span class="">03</span>
+<h4 class="">Office</h4>
 </div>
 </a>
-<a class="group relative aspect-[4/5] border-r border-b border-black/10 overflow-hidden" href="applications.html#retail" id="space-ret">
-<img class="absolute inset-0 w-full h-full object-cover image-grayscale opacity-85 group-hover:opacity-100 transform group-hover:scale-110" loading="lazy" src="assets/images/applications/retail-workspace.png"/>
-<div class="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-all duration-[10000ms] pointer-events-none"></div>
-<div class="category-label absolute bottom-0 left-0 w-[190px] md:w-[240px] bg-white border-t border-r border-[#134095]/20 p-3 px-5 flex items-center gap-3 z-10">
-<span class="text-[12px] uppercase tracking-[0.2em] font-bold text-[#EF7F1A] shrink-0">04</span>
-<h4 class="text-2xl font-serif text-[#134095] whitespace-nowrap">Retail</h4>
+<a class="application-entry" href="applications.html#retail" id="space-ret">
+<img alt="Retail lighting application" class="" decoding="async" height="1368" loading="lazy" src="assets/images/applications/retail-workspace.png" width="2431"/>
+
+<div class="application-caption">
+<span class="">04</span>
+<h4 class="">Retail</h4>
 </div>
 </a>
-<a class="group relative aspect-[4/5] border-r border-black/10 overflow-hidden" href="applications.html#hospitality" id="space-hos">
-<img class="absolute inset-0 w-full h-full object-cover image-grayscale opacity-85 group-hover:opacity-100 transform group-hover:scale-110" loading="lazy" src="assets/images/applications/hospitality-bar.jpg"/>
-<div class="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-all duration-[10000ms] pointer-events-none"></div>
-<div class="category-label absolute bottom-0 left-0 w-[190px] md:w-[240px] bg-white border-t border-r border-[#134095]/20 p-3 px-5 flex items-center gap-3 z-10">
-<span class="text-[12px] uppercase tracking-[0.2em] font-bold text-[#EF7F1A] shrink-0">05</span>
-<h4 class="text-2xl font-serif text-[#134095] whitespace-nowrap">Hospitality</h4>
+<a class="application-entry" href="applications.html#hospitality" id="space-hos">
+<img alt="Hospitality lighting application" class="" decoding="async" height="684" loading="lazy" src="assets/images/applications/hospitality-bar.jpg" width="1024"/>
+
+<div class="application-caption">
+<span class="">05</span>
+<h4 class="">Hospitality</h4>
 </div>
 </a>
-<a class="group relative aspect-[4/5] overflow-hidden" href="applications.html#healthcare" id="space-hea">
-<img class="absolute inset-0 w-full h-full object-cover image-grayscale opacity-85 group-hover:opacity-100 transform group-hover:scale-110" loading="lazy" src="assets/images/applications/healthcare.webp"/>
-<div class="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-all duration-[10000ms] pointer-events-none"></div>
-<div class="category-label absolute bottom-0 left-0 w-[190px] md:w-[240px] bg-white border-t border-r border-[#134095]/20 p-3 px-5 flex items-center gap-3 z-10">
-<span class="text-[12px] uppercase tracking-[0.2em] font-bold text-[#EF7F1A] shrink-0">06</span>
-<h4 class="text-2xl font-serif text-[#134095] whitespace-nowrap">Healthcare</h4>
+<a class="application-entry" href="applications.html#healthcare" id="space-hea">
+<img alt="Healthcare lighting application" class="" decoding="async" height="545" loading="lazy" src="assets/images/applications/healthcare.webp" width="1000"/>
+
+<div class="application-caption">
+<span class="">06</span>
+<h4 class="">Healthcare</h4>
 </div>
 </a>
 </div>
-</section>
-<!-- FEATURED PROJECTS -->
-<section class="home-projects py-12 md:py-24 border-b border-[var(--border-neutral)]">
-<div class="home-section-heading px-8 lg:px-16 mb-20 flex justify-between items-end">
+</section><section class="home-projects editorial-section">
+<div class="section-heading">
 <div>
 <span class="text-[10px] uppercase tracking-[0.4em] text-[#134095]/90 block mb-4">Portfolio</span>
 <h2 class="text-4xl font-serif">Architectural Landmarks</h2>
 </div>
 <a class="text-[10px] uppercase tracking-[0.2em] font-semibold underline-hover" href="projects.html" id="view-all-projects">View Archive</a>
 </div>
-<style>
-.blue-scrollbar::-webkit-scrollbar { height: 8px; }
-.blue-scrollbar::-webkit-scrollbar-track { background: rgba(19, 64, 149, 0.08); border-radius: 4px; }
-.blue-scrollbar::-webkit-scrollbar-thumb { background: #134095; border-radius: 4px; }
-.blue-scrollbar::-webkit-scrollbar-thumb:hover { background: #0d2d6b; }
-.blue-scrollbar { scrollbar-color: #134095 rgba(19, 64, 149, 0.08); scrollbar-width: thin; }
-</style>
-<div class="home-project-strip flex overflow-x-auto px-8 lg:px-16 gap-8 pb-4 blue-scrollbar">
+
+<div class="home-project-strip">
 <div class="home-project-card w-full md:w-auto md:min-w-[400px] lg:min-w-[600px] group">
 <div class="aspect-[16/10] overflow-hidden mb-6">
-<img class="w-full h-full object-cover image-grayscale group-hover:scale-105 transition-transform duration-1000" loading="lazy" src="assets/images/temporary/beton-product-render.webp"/>
+<img alt="Architectural Landmarks" class="w-full h-full object-cover image-grayscale group-hover:scale-105 transition-transform duration-1000" decoding="async" height="4000" loading="lazy" src="assets/images/temporary/beton-product-render.webp" width="4000"/>
 </div>
 <div class="home-project-meta flex justify-between items-start">
 <div>
@@ -461,7 +145,7 @@
 </div>
 <div class="home-project-card w-full md:w-auto md:min-w-[400px] lg:min-w-[600px] group">
 <div class="aspect-[16/10] overflow-hidden mb-6">
-<img class="w-full h-full object-cover image-grayscale group-hover:scale-105 transition-transform duration-1000" loading="lazy" src="assets/images/temporary/beton-architectural-space.webp"/>
+<img alt="Architectural Landmarks" class="w-full h-full object-cover image-grayscale group-hover:scale-105 transition-transform duration-1000" decoding="async" height="1536" loading="lazy" src="assets/images/temporary/beton-architectural-space.webp" width="2470"/>
 </div>
 <div class="home-project-meta flex justify-between items-start">
 <div>
@@ -473,7 +157,7 @@
 </div>
 <div class="home-project-card w-full md:w-auto md:min-w-[400px] lg:min-w-[600px] group">
 <div class="aspect-[16/10] overflow-hidden mb-6">
-<img class="w-full h-full object-cover image-grayscale group-hover:scale-105 transition-transform duration-1000" loading="lazy" src="assets/images/applications/commercial-showroom.jpg"/>
+<img alt="Architectural Landmarks" class="w-full h-full object-cover image-grayscale group-hover:scale-105 transition-transform duration-1000" decoding="async" height="854" loading="lazy" src="assets/images/applications/commercial-showroom.jpg" width="1280"/>
 </div>
 <div class="home-project-meta flex justify-between items-start">
 <div>
@@ -484,9 +168,35 @@
 </div>
 </div>
 </div>
-</section>
-<!-- WHY CHOOSE BETON -->
-<section class="py-12 md:py-24 px-8 lg:px-16 border-b border-[var(--border-neutral)] bg-white">
+</section><section aria-labelledby="collection-title" class="editorial-collection editorial-section"><div class="section-heading"><h2 id="collection-title">Products</h2><a class="editorial-link" href="products.html">Explore Collection <span aria-hidden="true">↗</span></a></div><div aria-live="polite" class="home-collection" id="home-collection"><p>Loading Products Collection…</p></div></section><section class="editorial-engineering editorial-section">
+<div class="lg:w-1/2 p-6 md:p-12 lg:p-24 bg-[#FEFEFE]">
+<span class="text-[10px] uppercase tracking-[0.4em] text-[#134095]/90 block mb-6">Craftsmanship</span>
+<h2 class="text-4xl lg:text-5xl font-serif leading-tight mb-8">
+                    A Legacy of <br/><em class="italic text-[#EF7F1A]">Precision Engineering.</em>
+</h2>
+<p class="text-sm text-neutral-600 leading-relaxed mb-12 max-w-md">
+                    Based in Bardoli, Gujarat, Beton operates a state-of-the-art facility where innovation meets meticulous quality control. We don't just manufacture; we refine the art of light.
+                </p>
+<div class="space-y-6">
+<div class="flex items-center gap-6 group cursor-default">
+<span class="text-[10px] text-[#EF7F1A] font-mono">01</span>
+<span class="text-xs uppercase tracking-[0.2em] font-medium border-b border-transparent group-hover:border-[#EF7F1A] transition-all">Research &amp; Development</span>
+</div>
+<div class="flex items-center gap-6 group cursor-default">
+<span class="text-[10px] text-[#EF7F1A] font-mono">02</span>
+<span class="text-xs uppercase tracking-[0.2em] font-medium border-b border-transparent group-hover:border-[#EF7F1A] transition-all">High-Grade Assembly</span>
+</div>
+<div class="flex items-center gap-6 group cursor-default">
+<span class="text-[10px] text-[#EF7F1A] font-mono">03</span>
+<span class="text-xs uppercase tracking-[0.2em] font-medium border-b border-transparent group-hover:border-[#EF7F1A] transition-all">Quality Assurance Protocols</span>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative bg-neutral-100 overflow-hidden">
+<img alt="A Legacy of Precision Engineering." class="w-full h-full object-cover image-grayscale" decoding="async" height="4000" loading="lazy" src="assets/images/temporary/beton-product-render.webp" width="4000"/>
+<div class="absolute inset-0 bg-neutral-900/10"></div>
+</div>
+</section><section class="editorial-benefits editorial-section">
 <div class="grid grid-cols-1 lg:grid-cols-5 gap-12">
 <div class="flex flex-col border-r border-transparent lg:border-[#e5e5e5] pr-8">
 <iconify-icon class="text-3xl mb-6 text-[#134095]/90" icon="lucide:shield-check"></iconify-icon>
@@ -514,59 +224,13 @@
 <p class="text-xs leading-relaxed text-[#134095]/90">From selection to installation, our technical team provides dedicated support throughout the lifecycle.</p>
 </div>
 </div>
-</section>
-<!-- MANUFACTURING EXCELLENCE -->
-<section class="flex flex-col lg:flex-row border-b border-[var(--border-neutral)]">
-<div class="lg:w-1/2 p-6 md:p-12 lg:p-24 bg-[#FEFEFE]">
-<span class="text-[10px] uppercase tracking-[0.4em] text-[#134095]/90 block mb-6">Craftsmanship</span>
-<h2 class="text-4xl lg:text-5xl font-serif leading-tight mb-8">
-                    A Legacy of <br/><em class="italic text-[#EF7F1A]">Precision Engineering.</em>
-</h2>
-<p class="text-sm text-neutral-600 leading-relaxed mb-12 max-w-md">
-                    Based in Bardoli, Gujarat, Beton operates a state-of-the-art facility where innovation meets meticulous quality control. We don't just manufacture; we refine the art of light.
-                </p>
-<div class="space-y-6">
-<div class="flex items-center gap-6 group cursor-default">
-<span class="text-[10px] text-[#EF7F1A] font-mono">01</span>
-<span class="text-xs uppercase tracking-[0.2em] font-medium border-b border-transparent group-hover:border-[#EF7F1A] transition-all">Research &amp; Development</span>
-</div>
-<div class="flex items-center gap-6 group cursor-default">
-<span class="text-[10px] text-[#EF7F1A] font-mono">02</span>
-<span class="text-xs uppercase tracking-[0.2em] font-medium border-b border-transparent group-hover:border-[#EF7F1A] transition-all">High-Grade Assembly</span>
-</div>
-<div class="flex items-center gap-6 group cursor-default">
-<span class="text-[10px] text-[#EF7F1A] font-mono">03</span>
-<span class="text-xs uppercase tracking-[0.2em] font-medium border-b border-transparent group-hover:border-[#EF7F1A] transition-all">Quality Assurance Protocols</span>
-</div>
-</div>
-</div>
-<div class="lg:w-1/2 relative bg-neutral-100 overflow-hidden">
-<img class="w-full h-full object-cover image-grayscale" loading="lazy" src="assets/images/temporary/beton-product-render.webp"/>
-<div class="absolute inset-0 bg-neutral-900/10"></div>
-</div>
-</section>
-<!-- TESTIMONIALS -->
-<section class="py-12 md:py-24 px-8 lg:px-16 border-b border-[var(--border-neutral)]">
-<div class="max-w-3xl mx-auto text-center">
-<iconify-icon class="text-4xl text-white/90 mb-8" icon="ri:double-quotes-l"></iconify-icon>
-<p class="text-2xl font-serif leading-relaxed mb-10 italic">
-                    "Beton changed how we perceive architectural integration. Their fixtures aren't just tools; they're invisible brushstrokes that define our structures."
-                </p>
-<div class="flex flex-col items-center">
-<div class="w-12 h-[1px] bg-neutral-900 mb-4"></div>
-<span class="text-[10px] uppercase tracking-widest font-bold">Ar. Sanjeev Mehta</span>
-<span class="text-[10px] uppercase tracking-[0.2em] text-[#134095]/90">Principal Architect, SM Studio</span>
-</div>
-</div>
-</section>
-<!-- DIGITAL RESOURCES SECTION -->
-<section class="home-products py-12 md:py-20 border-b border-[var(--border-neutral)] bg-[#fcfdfd]">
-<div class="home-section-heading px-8 lg:px-16 mb-12 flex justify-between items-baseline">
+</section><section class="editorial-resources editorial-section">
+<div class="section-heading">
 <div>
 <h2 class="text-3xl font-serif text-[#134095]">Digital Resources</h2>
-<p class="text-xs text-gray-500 mt-1 uppercase tracking-widest font-semibold">Interactive Catalogues & Official Price Lists</p>
+<p class="text-xs text-gray-500 mt-1 uppercase tracking-widest font-semibold">Interactive Catalogues &amp; Official Price Lists</p>
 </div>
-<a class="text-[10px] uppercase tracking-[0.2em] font-semibold underline-hover text-[#EF7F1A]" href="resources.html">View All Resources &rarr;</a>
+<a class="text-[10px] uppercase tracking-[0.2em] font-semibold underline-hover text-[#EF7F1A]" href="resources.html">View All Resources →</a>
 </div>
 <div class="px-8 lg:px-16 grid grid-cols-1 md:grid-cols-2 gap-8">
 <!-- Resource 1: Product Catalogue -->
@@ -580,15 +244,14 @@
 <p class="text-xs text-gray-600 leading-relaxed mb-6">Complete architectural luminaire specifications, photometric details, and mounting options in an interactive 3D flipbook.</p>
 </div>
 <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
-<a href="price-list.html?file=assets/docs/BETON_Catalogue.pdf" class="flex-1 text-center py-2.5 px-4 bg-[#134095] hover:bg-[#0d2d6b] text-white text-xs font-semibold uppercase tracking-wider rounded transition-colors">
+<a class="flex-1 text-center py-2.5 px-4 bg-[#134095] hover:bg-[#0d2d6b] text-white text-xs font-semibold uppercase tracking-wider rounded transition-colors" href="price-list.html?file=assets/docs/BETON_Catalogue.pdf">
 Open Flipbook
 </a>
-<a href="assets/docs/BETON_Catalogue.pdf" download class="py-2.5 px-4 border border-gray-300 hover:border-[#EF7F1A] text-gray-700 hover:text-[#EF7F1A] text-xs font-semibold uppercase tracking-wider rounded transition-colors flex items-center gap-1">
+<a class="py-2.5 px-4 border border-gray-300 hover:border-[#EF7F1A] text-gray-700 hover:text-[#EF7F1A] text-xs font-semibold uppercase tracking-wider rounded transition-colors flex items-center gap-1" download="" href="assets/docs/BETON_Catalogue.pdf">
 Download PDF
 </a>
 </div>
 </div>
-
 <!-- Resource 2: Price List -->
 <div class="p-8 border border-[var(--border-neutral)] bg-white rounded shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
 <div>
@@ -600,28 +263,63 @@ Download PDF
 <p class="text-xs text-gray-600 leading-relaxed mb-6">Full price schedule and model reference codes for commercial and residential architectural lighting systems.</p>
 </div>
 <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
-<a href="price-list.html?file=assets/docs/beton-price-list.pdf" class="flex-1 text-center py-2.5 px-4 bg-[#EF7F1A] hover:bg-[#d66d12] text-white text-xs font-semibold uppercase tracking-wider rounded transition-colors">
+<a class="flex-1 text-center py-2.5 px-4 bg-[#EF7F1A] hover:bg-[#d66d12] text-white text-xs font-semibold uppercase tracking-wider rounded transition-colors" href="price-list.html?file=assets/docs/beton-price-list.pdf">
 Open Price List
 </a>
-<a href="assets/docs/beton-price-list.pdf" download class="py-2.5 px-4 border border-gray-300 hover:border-[#EF7F1A] text-gray-700 hover:text-[#EF7F1A] text-xs font-semibold uppercase tracking-wider rounded transition-colors flex items-center gap-1">
+<a class="py-2.5 px-4 border border-gray-300 hover:border-[#EF7F1A] text-gray-700 hover:text-[#EF7F1A] text-xs font-semibold uppercase tracking-wider rounded transition-colors flex items-center gap-1" download="" href="assets/docs/beton-price-list.pdf">
 Download PDF
 </a>
 </div>
 </div>
 </div>
-</section>
+</section><section class="editorial-ethos editorial-section">
+<div class="lg:w-1/4">
+<span class="text-[10px] uppercase tracking-[0.4em] text-[#134095]/90">The Beton Ethos</span>
+</div>
+<div class="lg:w-3/4">
+<p class="ethos-statement">
+                    At Beton, we believe lighting is more than illumination - it is an <em class="italic text-[#EF7F1A]">essential part of architecture</em> that shapes experiences, enhances spaces, and brings ideas to life. Our precision-engineered solutions seamlessly combine aesthetics with uncompromising performance.
+                </p>
+</div>
+</section><section class="editorial-testimonial editorial-section">
+<div class="max-w-3xl mx-auto text-center">
+<iconify-icon class="text-4xl text-white/90 mb-8" icon="ri:double-quotes-l"></iconify-icon>
+<p class="text-2xl font-serif leading-relaxed mb-10 italic">
+                    "Beton changed how we perceive architectural integration. Their fixtures aren't just tools; they're invisible brushstrokes that define our structures."
+                </p>
+<div class="flex flex-col items-center">
+<div class="w-12 h-[1px] bg-neutral-900 mb-4"></div>
+<span class="text-[10px] uppercase tracking-widest font-bold">Ar. Sanjeev Mehta</span>
+<span class="text-[10px] uppercase tracking-[0.2em] text-[#134095]/90">Principal Architect, SM Studio</span>
+</div>
+</div>
+</section></main>
+<!-- MISSION OVERVIEW -->
+
+<!-- SHOP BY SPACE -->
+
+<!-- FEATURED PROJECTS -->
+
+<!-- WHY CHOOSE BETON -->
+
+<!-- MANUFACTURING EXCELLENCE -->
+
+<!-- TESTIMONIALS -->
+
+<!-- DIGITAL RESOURCES SECTION -->
+
 <!-- FOOTER -->
-<footer class="site-footer py-12 md:py-24 px-8 lg:px-16 bg-[#134095] text-[#FEFEFE]">
+<footer class="editorial-footer">
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-24">
 <div class="col-span-1 lg:col-span-1">
-<a class="footer-logo-link block mb-8" href="index.html"><img alt="Beton" class="footer-logo h-14 object-contain rounded" src="Beton_logo.webp"/></a>
+<a class="footer-logo-link block mb-8" href="index.html"><img alt="Beton" class="footer-logo h-14 object-contain rounded" decoding="async" height="2186" src="Beton_logo.webp" width="2386"/></a>
 <p class="text-xs leading-relaxed text-[#FEFEFE]/90 max-w-xs mb-4">Architectural lighting solutions designed for longevity, performance, and aesthetic purity. Based in India, illuminating the world.</p>
-<p class="text-xs text-[#FEFEFE]/90 mb-8 font-medium">Have questions? Ask us at <a href="mailto:info@betonlighting.com" class="text-[#EF7F1A] hover:underline font-semibold transition-colors">info@betonlighting.com</a></p>
+<p class="text-xs text-[#FEFEFE]/90 mb-8 font-medium">Have questions? Ask us at <a class="text-[#EF7F1A] hover:underline font-semibold transition-colors" href="mailto:info@betonlighting.com">info@betonlighting.com</a></p>
 <div class="flex gap-6">
-<a class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.instagram.com/beton_lighting" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><iconify-icon class="text-xl" icon="mdi:instagram"></iconify-icon></a>
-<a class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.facebook.com/share/1Dmq8ha2n7" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><iconify-icon class="text-xl" icon="mdi:facebook"></iconify-icon></a>
-<a class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="mailto:info@betonlighting.com" aria-label="Email"><iconify-icon class="text-xl" icon="mdi:email"></iconify-icon></a>
-<a class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://maps.app.goo.gl/ns9xnbYXUZdAXLPT6" target="_blank" rel="noopener noreferrer" aria-label="Location"><iconify-icon class="text-xl" icon="mdi:map-marker"></iconify-icon></a>
+<a aria-label="Instagram" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.instagram.com/beton_lighting" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:instagram"></iconify-icon></a>
+<a aria-label="Facebook" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.facebook.com/share/1Dmq8ha2n7" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:facebook"></iconify-icon></a>
+<a aria-label="Email" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="mailto:info@betonlighting.com"><iconify-icon class="text-xl" icon="mdi:email"></iconify-icon></a>
+<a aria-label="Location" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://maps.app.goo.gl/ns9xnbYXUZdAXLPT6" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:map-marker"></iconify-icon></a>
 </div>
 </div>
 <div>
@@ -637,7 +335,7 @@ Download PDF
 <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Resources</h4>
 <ul class="space-y-4">
 <li><a class="text-xs text-[#EF7F1A] font-semibold hover:underline transition-colors" href="price-list.html">Interactive Price List (3D)</a></li>
-<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="resources.html">Digital Catalogues & Resources</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="resources.html">Digital Catalogues &amp; Resources</a></li>
 <li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Technical Datasheets</a></li>
 <li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Installation Guides</a></li>
 <li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Warranty Policy</a></li>
@@ -646,18 +344,18 @@ Download PDF
 <div>
 <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Newsletter</h4>
 <p class="text-xs text-[#FEFEFE]/90 mb-6">Subscribe for updates on our latest projects and architectural innovations.</p>
-<form id="newsletter-form" class="relative flex border-b border-[#EF7F1A]/30 pb-2 w-full">
-<input type="hidden" name="access_key" value="d3fc88dd-15fc-46ad-b02a-0bba498f0718">
-<input type="hidden" name="subject" value="New Newsletter Subscription">
-<input type="hidden" name="from_name" value="Beton Website Newsletter">
-<input type="hidden" name="message" id="newsletter-message" value="for newsletter subscription request">
-<input class="bg-transparent border-none text-xs w-full focus:outline-none placeholder:text-white/90 text-white" placeholder="Email address" type="email" name="email" required/>
-<button type="submit" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors"><iconify-icon icon="lucide:arrow-right"></iconify-icon></button>
+<form class="relative flex border-b border-[#EF7F1A]/30 pb-2 w-full" id="newsletter-form">
+<input name="access_key" type="hidden" value="d3fc88dd-15fc-46ad-b02a-0bba498f0718"/>
+<input name="subject" type="hidden" value="New Newsletter Subscription"/>
+<input name="from_name" type="hidden" value="Beton Website Newsletter"/>
+<input id="newsletter-message" name="message" type="hidden" value="for newsletter subscription request"/>
+<input aria-label="Email address" autocomplete="email" class="bg-transparent border-none text-xs w-full focus:outline-none placeholder:text-white/90 text-white" id="index-newsletter-form-0" name="email" placeholder="Email address" required="" type="email">
+<button aria-label="Submit newsletter subscription" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" type="submit"><iconify-icon icon="lucide:arrow-right"></iconify-icon></button>
 </form>
 </div>
 </div>
 <div class="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
-<p class="text-[10px] uppercase tracking-widest text-[#FEFEFE]/90">© <span data-current-year>2026</span> Beton Lighting. All Rights Reserved.</p>
+<p class="text-[10px] uppercase tracking-widest text-[#FEFEFE]/90">© <span data-current-year="">2026</span> Beton Lighting. All Rights Reserved.</p>
 <div class="flex gap-10">
 <a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="privacy.html">Privacy</a>
 <a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="terms.html">Terms</a>
@@ -665,11 +363,10 @@ Download PDF
 </div>
 </div>
 </footer></div>
-<div class="beton-sticky-enquiry" aria-label="Quick enquiry actions">
+<div aria-label="Quick enquiry actions" class="editorial-contact-links">
 <a class="secondary" href="tel:+919909912897"><iconify-icon icon="lucide:phone"></iconify-icon><span>Call</span></a>
 <a class="primary" href="contact.html"><iconify-icon icon="lucide:send"></iconify-icon><span>Contact Us</span></a>
 </div>
-
 <script>
     // Newsletter Form AJAX handler
     document.querySelectorAll('#newsletter-form').forEach(form => {
@@ -678,13 +375,13 @@ Download PDF
             const emailInput = form.querySelector('input[type="email"]');
             const button = form.querySelector('button');
             const originalContent = button.innerHTML;
-            
+
             const messageInput = form.querySelector('#newsletter-message');
             messageInput.value = `for newsletter - ${emailInput.value}`;
-            
+
             button.disabled = true;
             button.innerHTML = '<iconify-icon icon="line-md:loading-loop"></iconify-icon>';
-            
+
             // Send to Web3Forms
             const web3Promise = fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
@@ -692,11 +389,11 @@ Download PDF
             });
 
             // Send to Supabase
-            const supabasePromise = typeof supabase !== 'undefined' 
-                ? supabase.from('inquiries').insert([{ 
-                    name: 'Newsletter Subscriber', 
-                    email: emailInput.value, 
-                    message: 'Newsletter Subscription' 
+            const supabasePromise = typeof supabase !== 'undefined'
+                ? supabase.from('inquiries').insert([{
+                    name: 'Newsletter Subscriber',
+                    email: emailInput.value,
+                    message: 'Newsletter Subscription'
                   }])
                 : Promise.resolve();
 
@@ -795,7 +492,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         const card = document.createElement('a');
         const rawTitle = (p.title || p.category || 'residence').toLowerCase().trim();
         const targetId = idMap[rawTitle] || rawTitle.replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-        
+
         card.href = 'projects.html#' + targetId;
         card.className = 'home-project-card w-full md:w-auto md:min-w-[400px] lg:min-w-[500px] group block';
         const img = p.image_url || 'assets/images/applications/residential-living.jpg';
@@ -817,11 +514,3 @@ document.addEventListener('DOMContentLoaded', async () => {
 </script>
 </body>
 </html>
-
-
-
-
-
-
-
-

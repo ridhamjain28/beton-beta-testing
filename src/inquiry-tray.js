@@ -17,11 +17,12 @@ if (typeof document !== 'undefined' && !document.getElementById('inquiry-tray-cu
             right: 16px !important;
             z-index: 100 !important;
             box-sizing: border-box !important;
-            transition: all 0.3s ease !important;
+            transition: background-color 160ms ease !important;
+            box-shadow: none !important;
         }
         @media (max-width: 767px) {
             #beton-floating-inquiry-tray {
-                bottom: 80px !important;
+                bottom: 16px !important;
             }
         }
         @media (min-width: 768px) {
@@ -34,7 +35,7 @@ if (typeof document !== 'undefined' && !document.getElementById('inquiry-tray-cu
             height: 44px !important;
             min-width: 44px !important;
             max-width: 44px !important;
-            border-radius: 9999px !important;
+            border-radius: 2px !important;
             padding: 0 !important;
             display: flex !important;
             align-items: center !important;
@@ -43,8 +44,9 @@ if (typeof document !== 'undefined' && !document.getElementById('inquiry-tray-cu
         #beton-floating-inquiry-tray.tray-collapsed {
             width: auto !important;
             min-width: 0 !important;
+            min-height: 50px;
             max-width: 280px !important;
-            border-radius: 9999px !important;
+            border-radius: 2px !important;
             padding: 8px 12px !important;
             display: flex !important;
             align-items: center !important;
@@ -52,11 +54,14 @@ if (typeof document !== 'undefined' && !document.getElementById('inquiry-tray-cu
         #beton-floating-inquiry-tray.tray-expanded {
             width: 288px !important;
             max-width: calc(100vw - 32px) !important;
-            border-radius: 12px !important;
+            border-radius: 2px !important;
             padding: 14px !important;
             display: flex !important;
             flex-direction: column !important;
         }
+        #beton-floating-inquiry-tray[hidden] { display: none !important; }
+        .has-product-action #beton-floating-inquiry-tray { bottom: 88px !important; }
+        #beton-floating-inquiry-tray button { min-width: 44px; min-height: 44px; }
         .inquiry-tray-scrollbar {
             scrollbar-width: thin;
             scrollbar-color: rgba(255, 255, 255, 0.35) transparent;
@@ -143,8 +148,9 @@ function updateInquiryTrayUI() {
     const lastItem = count > 0 ? list[count - 1] : null;
     const label = count > 0 ? (count > 1 ? `${lastItem.name} +${count - 1} more` : lastItem.name) : 'No items selected';
 
-    // Always show tray - minimal icon pill when empty, full pill when items present
+    // Show the shortlist only after a selection; the collection stays unobstructed.
     tray.style.display = '';
+    tray.hidden = count === 0 && !_popoverOpen;
 
     if (!_popoverOpen) {
         if (count === 0) {
@@ -166,7 +172,7 @@ function updateInquiryTrayUI() {
                         <span class="text-[11px] sm:text-xs font-semibold truncate text-white/90">${label}</span>
                     </div>
                 </a>
-                
+
                 <button type="button" onclick="toggleInquiryPopover(event)" class="p-1.5 rounded-full bg-white/10 hover:bg-[#EF7F1A] text-white transition-all flex items-center justify-center flex-shrink-0" title="Expand Inquiry Tray">
                     <iconify-icon icon="heroicons:chevron-up-20-solid" class="text-sm sm:text-base block"></iconify-icon>
                 </button>
@@ -189,7 +195,7 @@ function updateInquiryTrayUI() {
                     </button>
                 </div>
             `).join('');
-            
+
             // Add More Products button below selected items
             itemsHTML += `
                 <a href="products.html" class="flex items-center justify-center gap-1.5 py-1.5 px-3 mt-1.5 text-[9px] sm:text-[10px] uppercase font-bold text-[#EF7F1A] hover:text-white hover:bg-[#EF7F1A]/20 transition-all rounded-lg border border-dashed border-[#EF7F1A]/50 w-full text-center">
@@ -244,7 +250,7 @@ function updateInquiryTrayUI() {
     if (ctaAddBtn && detailsCb && detailsCb.dataset.productRef) {
         const activeRef = detailsCb.dataset.productRef;
         const isSelected = isInquirySelected(activeRef);
-        
+
         if (isSelected) {
             ctaAddBtn.className = 'w-full flex items-center justify-center gap-3 bg-[#134095] text-white py-4 text-xs uppercase tracking-[0.25em] font-bold hover:bg-[#0f3278] transition-all rounded-lg border-2 border-[#134095] shadow-md';
             ctaAddBtn.innerHTML = `

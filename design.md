@@ -53,6 +53,14 @@ Gujarat, with a strong initial focus on South Gujarat.
 
 ## 2. Design Direction
 
+### Approved A+ direction
+
+Use architecture-led editorial composition as the primary direction: approximately 70% A (architectural brand), 15% D (relationships between spaces and products where supported by existing content), 10% B (technical clarity), and 5% C (occasional atmospheric photography). The interface remains light.
+
+The homepage sequence is architecture and brand, applications, projects, products, engineering, professional resources, then company and contact. Use unequal image compositions, restrained typography, sharp controls, and ample space. Keep existing copy, claims, product data, document availability, and destinations intact during this visual redesign.
+
+Mobile catalogue discovery uses search, a user-controlled one/two-column view, and a filter dialog. Product details prioritize the gallery and readable specifications, with a dismissible mobile enquiry action. Shared visual tokens and responsive component rules live in `src/editorial.css`; Tailwind utilities are compiled from `src/input.css` into `src/styles.css`.
+
 ### Core visual character
 
 The website should combine:
