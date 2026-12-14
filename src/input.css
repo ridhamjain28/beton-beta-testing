@@ -2,10 +2,981 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Visual tokens and components live in editorial.css. Keep generated utilities
-   independent of the site's semantic layout and widget-specific styles. */
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Montserrat', sans-serif; }
-  input:-webkit-autofill { -webkit-text-fill-color: #111827; }
+  :root {
+    --beton-cobalt: #134095;
+    --beton-orange: #EF7F1A;
+    --beton-yellow: #FECC00;
+    --beton-white: #FEFEFE;
+    --beton-ink: #111827;
+    --beton-body: #374151;
+    --beton-muted: #6B7280;
+    --beton-hairline: #D9DEE8;
+    --beton-soft: #F5F7FA;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--beton-white);
+    color: var(--beton-cobalt);
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--beton-yellow);
+    outline-offset: 3px;
+  }
+
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+  }
+
+  /* Override browser autofill styles */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover, 
+  input:-webkit-autofill:focus, 
+  input:-webkit-autofill:active,
+  textarea:-webkit-autofill,
+  textarea:-webkit-autofill:hover,
+  textarea:-webkit-autofill:focus,
+  textarea:-webkit-autofill:active,
+  select:-webkit-autofill,
+  select:-webkit-autofill:hover,
+  select:-webkit-autofill:focus,
+  select:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #FEFEFE inset !important;
+    -webkit-text-fill-color: #111827 !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
 }
+
+@layer components {
+  .beton-contact-card {
+    border: 1px solid var(--beton-hairline);
+    background: var(--beton-white);
+  }
+
+  .contact-data-link {
+    display: inline-block;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .beton-sticky-enquiry {
+    display: none;
+  }
+
+  /* Unified Radio and Checkbox Styling System */
+  .radio-custom,
+  input[type="radio"].radio-custom,
+  input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50% !important;
+    border: 2px solid #134095;
+    background-color: #ffffff;
+    cursor: pointer;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease-in-out;
+    flex-shrink: 0;
+  }
+
+  .radio-custom:hover,
+  input[type="radio"].radio-custom:hover,
+  input[type="radio"]:hover {
+    border-color: #EF7F1A;
+  }
+
+  .radio-custom:checked,
+  input[type="radio"].radio-custom:checked,
+  input[type="radio"]:checked {
+    border-color: #EF7F1A !important;
+    background-color: #ffffff !important;
+  }
+
+  .radio-custom:checked::after,
+  input[type="radio"].radio-custom:checked::after,
+  input[type="radio"]:checked::after {
+    content: '' !important;
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50% !important;
+    background-color: #EF7F1A !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  /* Checkboxes: Singular Round Circle Box filled with Brand Blue (#134095) when checked. No ticks, no inner dots. */
+  .checkbox-custom,
+  input[type="checkbox"].checkbox-custom,
+  input[type="checkbox"].inquiry-checkbox,
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50% !important; /* SINGULAR ROUND CIRCLE */
+    border: 2px solid #134095;
+    background-color: #ffffff;
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+    vertical-align: middle;
+    transition: all 0.2s ease-in-out;
+    flex-shrink: 0;
+    margin: 0;
+    outline: none;
+  }
+
+  .checkbox-custom:hover,
+  input[type="checkbox"].checkbox-custom:hover,
+  input[type="checkbox"].inquiry-checkbox:hover,
+  input[type="checkbox"]:hover {
+    border-color: #134095;
+  }
+
+  .checkbox-custom:checked,
+  input[type="checkbox"].checkbox-custom:checked,
+  input[type="checkbox"].inquiry-checkbox:checked,
+  input[type="checkbox"]:checked {
+    background-color: #134095 !important; /* FILLED WITH BRAND BLUE */
+    border-color: #134095 !important;
+  }
+
+  .checkbox-custom:checked::after,
+  input[type="checkbox"].checkbox-custom:checked::after,
+  input[type="checkbox"].inquiry-checkbox:checked::after,
+  input[type="checkbox"]:checked::after {
+    content: none !important; /* NO TICKS, NO DOTS */
+    display: none !important;
+  }
+  input[type="checkbox"].checkbox-custom:hover,
+  input[type="checkbox"]:hover {
+    border-color: #EF7F1A;
+  }
+
+  .checkbox-custom:checked,
+  input[type="checkbox"].checkbox-custom:checked,
+  input[type="checkbox"]:checked {
+    background-color: #EF7F1A !important;
+    border-color: #EF7F1A !important;
+  }
+
+  .checkbox-custom:checked::after,
+  input[type="checkbox"].checkbox-custom:checked::after,
+  input[type="checkbox"]:checked::after {
+    content: '\2713' !important;
+    color: #ffffff !important;
+    font-size: 13px !important;
+    font-weight: 900 !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
+
+@layer utilities {
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  @media (max-width: 767px) {
+    body {
+      overflow-x: hidden;
+      padding-bottom: 74px;
+    }
+
+    html,
+    body {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    main,
+    section,
+    header,
+    footer,
+    nav {
+      max-width: 100vw !important;
+      box-sizing: border-box;
+    }
+
+    body > .beton-page-root,
+    body > div:not(#beton-floating-inquiry-tray):not(#mobile-menu-overlay),
+    .min-h-screen,
+    .relative.min-h-screen {
+      width: 100% !important;
+      max-width: 100% !important;
+      overflow-x: hidden;
+      box-sizing: border-box;
+    }
+
+    .max-w-\[1440px\] {
+      width: 100% !important;
+      max-width: 100% !important;
+    }
+
+    img,
+    video,
+    canvas,
+    svg {
+      max-width: 100%;
+    }
+
+    [class*="w-1/"],
+    [class*="lg:w-"],
+    [class*="md:w-"] {
+      max-width: 100% !important;
+    }
+
+    .px-8,
+    .lg\:px-16 {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+    }
+
+    .p-8,
+    .p-10,
+    .p-12,
+    .p-16,
+    .p-20 {
+      padding: 20px !important;
+    }
+
+    .pt-24,
+    .pt-40 {
+      padding-top: 72px !important;
+    }
+
+    .pb-16,
+    .pb-24,
+    .pb-32 {
+      padding-bottom: 56px !important;
+    }
+
+    .flex > *,
+    .grid > * {
+      min-width: 0;
+    }
+
+    header {
+      height: 64px !important;
+      padding-left: 16px !important;
+      padding-right: 16px !important;
+    }
+
+    header img {
+      height: 44px !important;
+      width: auto;
+    }
+
+    section {
+      scroll-margin-top: 76px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    p,
+    a,
+    span,
+    li {
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    p {
+      white-space: normal !important;
+    }
+
+    section p,
+    section h1,
+    section h2,
+    section h3,
+    .home-hero-copy > *,
+    .contact-intro-panel > *,
+    .contact-form-panel > *,
+    .contact-intro-panel .space-y-8,
+    .contact-form-panel form {
+      width: 100% !important;
+      max-width: calc(100vw - 44px) !important;
+      box-sizing: border-box;
+    }
+
+    section h1,
+    section h2 {
+      font-size: clamp(30px, 9.4vw, 42px) !important;
+      line-height: 1.12 !important;
+    }
+
+    section h3 {
+      font-size: clamp(21px, 6.4vw, 28px) !important;
+      line-height: 1.2 !important;
+    }
+
+    .text-\[30rem\] {
+      font-size: clamp(9rem, 46vw, 13rem) !important;
+    }
+
+    .tracking-\[0\.4em\],
+    .tracking-\[0\.3em\],
+    .tracking-\[0\.2em\],
+    .tracking-\[0\.6em\] {
+      letter-spacing: 0.09em !important;
+    }
+
+    .font-serif {
+      font-family: 'Montserrat', system-ui, sans-serif !important;
+      letter-spacing: -0.025em;
+    }
+
+    .text-center {
+      text-align: left !important;
+    }
+
+    .text-center .mx-auto {
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+    }
+
+    .home-hero {
+      height: auto !important;
+      min-height: 0 !important;
+      display: block !important;
+    }
+
+    .home-hero-media {
+      height: 48vh !important;
+      min-height: 280px;
+      width: 100% !important;
+    }
+
+    .home-hero-copy {
+      width: 100% !important;
+      border-left: 0 !important;
+      padding: 28px 20px 32px !important;
+      overflow: hidden;
+    }
+
+    .home-hero-copy h1 {
+      font-size: clamp(34px, 10.6vw, 46px) !important;
+      line-height: 1.08 !important;
+      margin-bottom: 22px !important;
+    }
+
+    .home-hero-copy p {
+      font-size: 16px !important;
+      line-height: 1.65 !important;
+      max-width: calc(100vw - 56px) !important;
+    }
+
+    .home-hero-copy a {
+      min-height: 52px;
+      width: 100%;
+      font-size: 12px !important;
+      letter-spacing: 0.12em !important;
+    }
+
+    .home-applications-intro {
+      display: block !important;
+    }
+
+    .home-applications-label,
+    .home-applications-copy {
+      width: 100% !important;
+      border-right: 0 !important;
+      padding: 20px !important;
+    }
+
+    .home-applications-label {
+      padding-bottom: 8px !important;
+      align-items: flex-start !important;
+    }
+
+    .home-applications-label h3 {
+      font-size: 13px !important;
+      line-height: 1.35 !important;
+      letter-spacing: 0.12em !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .home-applications-copy {
+      padding-top: 0 !important;
+    }
+
+    .home-applications-copy p {
+      max-width: none !important;
+      font-size: 16px !important;
+      line-height: 1.65 !important;
+      color: var(--beton-body) !important;
+    }
+
+    .home-applications .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .home-applications .grid > a {
+      aspect-ratio: 4 / 5 !important;
+      min-height: 190px;
+      border-right: 1px solid rgba(0, 0, 0, 0.1);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+
+    .home-applications h4 {
+      font-size: 20px !important;
+      line-height: 1.15 !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .home-section-heading {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: end !important;
+      margin-bottom: 32px !important;
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+    }
+
+    .home-section-heading h2 {
+      font-size: clamp(32px, 10vw, 40px) !important;
+      line-height: 1.12 !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .home-section-heading a {
+      align-self: end;
+      justify-self: end;
+      max-width: 112px;
+      font-size: 10px !important;
+      line-height: 1.35 !important;
+      letter-spacing: 0.12em !important;
+      overflow-wrap: normal;
+      word-break: normal;
+      text-align: right;
+    }
+
+    .home-products .home-section-heading {
+      grid-template-columns: 1fr;
+      align-items: start !important;
+    }
+
+    .home-products .home-section-heading a {
+      justify-self: start;
+      max-width: none;
+      text-align: left;
+    }
+
+    .home-project-strip {
+      gap: 20px !important;
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+      scroll-snap-type: x mandatory;
+    }
+
+    .home-project-card {
+      width: min(82vw, 340px) !important;
+      min-width: min(82vw, 340px) !important;
+      flex: 0 0 min(82vw, 340px);
+      scroll-snap-align: start;
+    }
+
+    .home-project-card .aspect-\[16\/10\] {
+      margin-bottom: 16px !important;
+    }
+
+    .home-project-meta {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: start !important;
+    }
+
+    .home-project-meta h3 {
+      font-size: 18px !important;
+      line-height: 1.22 !important;
+      letter-spacing: 0.01em !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .home-project-meta p {
+      font-size: 10px !important;
+      line-height: 1.45 !important;
+      letter-spacing: 0.1em !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .home-project-meta span {
+      min-width: 64px;
+      padding: 8px 9px !important;
+      text-align: center;
+      line-height: 1.15;
+      overflow-wrap: normal;
+      word-break: normal;
+      white-space: nowrap;
+    }
+
+    .home-products .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .home-products .grid > div {
+      padding: 14px !important;
+    }
+
+    .home-products .aspect-square {
+      margin-bottom: 14px !important;
+      padding: 18px !important;
+    }
+
+    .home-products h3 {
+      font-size: 12px !important;
+      line-height: 1.35 !important;
+      letter-spacing: 0.08em !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .site-footer {
+      padding-top: 40px !important;
+      padding-bottom: 34px !important;
+    }
+
+    .site-footer .grid {
+      gap: 36px !important;
+      margin-bottom: 44px !important;
+    }
+
+    .footer-logo-link {
+      width: 140px;
+      height: 96px;
+      display: flex !important;
+      align-items: center;
+      justify-content: center;
+      background: var(--beton-cobalt);
+      margin-bottom: 24px !important;
+    }
+
+    .footer-logo {
+      width: 116px !important;
+      height: auto !important;
+      max-height: 58px;
+      object-fit: contain;
+    }
+
+    footer a:has(img[src*="Beton_logo"]) {
+      width: 140px;
+      height: 96px;
+      display: flex !important;
+      align-items: center;
+      justify-content: center;
+      background: var(--beton-cobalt);
+      margin-bottom: 24px !important;
+    }
+
+    footer a:has(img[src*="Beton_logo"]) img {
+      width: 116px !important;
+      height: auto !important;
+      max-height: 58px;
+      object-fit: contain;
+    }
+
+    .site-footer p,
+    .site-footer li a {
+      font-size: 16px !important;
+      line-height: 1.7 !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .site-footer h4 {
+      margin-bottom: 20px !important;
+      font-size: 12px !important;
+      line-height: 1.35 !important;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    .mobile-section-pad {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+    }
+
+    .contact-hero-grid {
+      display: block !important;
+    }
+
+    .contact-intro-panel,
+    .contact-form-panel {
+      min-height: 0 !important;
+      width: 100% !important;
+      max-width: 100vw !important;
+      padding: 40px 20px !important;
+      overflow: hidden;
+    }
+
+    .contact-intro-panel h1 {
+      font-size: clamp(33px, 10vw, 42px) !important;
+      margin-bottom: 24px !important;
+    }
+
+    .contact-intro-panel p {
+      font-size: 16px !important;
+      line-height: 1.7 !important;
+      color: var(--beton-body) !important;
+      max-width: calc(100vw - 56px) !important;
+    }
+
+    .form-input {
+      font-size: 16px !important;
+      color: var(--beton-ink) !important;
+      min-height: 48px;
+    }
+
+    .form-input::placeholder {
+      color: #8B95A8 !important;
+      opacity: 1;
+    }
+
+    .wizard-step-nav {
+      gap: 12px !important;
+      align-items: flex-start !important;
+    }
+
+    .step-label {
+      font-size: 11px !important;
+      letter-spacing: 0.08em !important;
+    }
+
+    [id^="tab-"] {
+      flex: 0 0 auto;
+      padding-left: 14px !important;
+      padding-right: 14px !important;
+      font-size: 10px !important;
+      letter-spacing: 0.08em !important;
+    }
+
+    .overflow-x-auto {
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .overflow-x-auto::-webkit-scrollbar {
+      display: none;
+    }
+
+    .beton-sticky-enquiry {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 90;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0;
+      padding: 8px;
+      background: rgba(254, 254, 254, 0.96);
+      border-top: 1px solid var(--beton-hairline);
+      backdrop-filter: blur(10px);
+    }
+
+    .beton-sticky-enquiry a {
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-width: 0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.1;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .beton-sticky-enquiry .primary {
+      background: var(--beton-cobalt);
+      color: var(--beton-white);
+    }
+
+    .beton-sticky-enquiry .secondary {
+      border: 1px solid var(--beton-cobalt);
+      color: var(--beton-cobalt);
+      background: var(--beton-white);
+    }
+
+    .beton-contact-card a span {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .beton-contact-card {
+      overflow: hidden;
+      text-align: center !important;
+      align-items: center !important;
+    }
+
+    .beton-contact-card h4,
+    .beton-contact-card p,
+    .beton-contact-card a {
+      text-align: center !important;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .beton-sticky-enquiry a {
+      padding-left: 6px;
+      padding-right: 6px;
+      white-space: normal;
+    }
+
+    .beton-sticky-enquiry iconify-icon {
+      flex: 0 0 auto;
+    }
+  }
+}
+
+/* Global override to disable all grayscale effects */
+.image-grayscale {
+  filter: none !important;
+}
+
+/* ============================================================
+   PRODUCTS PAGE — Mobile filter sidebar & product grid
+   ============================================================ */
+
+/* Hide sidebar on mobile, show as collapsible row */
+@media (max-width: 1023px) {
+  /* Products page: sidebar stacks above grid but collapses */
+  .products-sidebar-mobile-toggle {
+    display: flex;
+  }
+
+  /* On mobile, sidebar is hidden by default — user taps to expand */
+  aside.lg\:w-64 {
+    width: 100% !important;
+    max-width: 100%;
+  }
+
+  /* Products main flex: stack sidebar above grid on mobile */
+  .flex-col.lg\:flex-row > aside {
+    order: 1;
+  }
+
+  .flex-col.lg\:flex-row > div.flex-1 {
+    order: 2;
+  }
+
+  /* Product grid: 2 columns on mobile */
+  #product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+}
+
+/* ============================================================
+   APPLICATION CATEGORY CARDS — Fix fixed-width label boxes
+   ============================================================ */
+@media (max-width: 767px) {
+  .category-label {
+    width: auto !important;
+    max-width: calc(100% - 16px) !important;
+    left: 8px !important;
+  }
+
+  .category-label h4 {
+    font-size: 16px !important;
+    white-space: normal !important;
+    word-break: break-word;
+  }
+
+  /* Application grid: 2 cols on mobile */
+  .home-applications .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .home-applications .grid > a {
+    aspect-ratio: 3 / 4 !important;
+    min-height: 160px;
+  }
+}
+
+/* ============================================================
+   MANUFACTURING / SPLIT SECTIONS — Fix p-16 lg:p-24 padding
+   ============================================================ */
+@media (max-width: 767px) {
+  /* Large padding sections */
+  .p-16, .p-24, .lg\:p-24 {
+    padding: 28px 20px !important;
+  }
+
+  /* WHY CHOOSE BETON — 5-col grid → 2-col on mobile */
+  .grid.grid-cols-1.lg\:grid-cols-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+  }
+
+  /* Manufacturing section: stack image below text */
+  .flex.flex-col.lg\:flex-row > div.lg\:w-1\/2 {
+    width: 100% !important;
+  }
+
+  /* Manufacturing image: fixed height on mobile */
+  .flex.flex-col.lg\:flex-row > div.lg\:w-1\/2.relative {
+    height: 260px !important;
+    min-height: 220px;
+  }
+
+  /* Mission section: remove w-1/4 and w-3/4 on mobile */
+  .flex.flex-col.lg\:flex-row > .lg\:w-1\/4,
+  .flex.flex-col.lg\:flex-row > .lg\:w-3\/4 {
+    width: 100% !important;
+  }
+
+  /* Gap reduction for stacked sections */
+  .gap-16 {
+    gap: 24px !important;
+  }
+
+  .gap-12 {
+    gap: 20px !important;
+  }
+}
+
+/* ============================================================
+   ABOUT PAGE — Mobile layout fixes
+   ============================================================ */
+@media (max-width: 767px) {
+  /* About hero text clamp */
+  .about-hero h1 {
+    font-size: clamp(32px, 10vw, 44px) !important;
+    line-height: 1.1 !important;
+  }
+
+  /* About stat rows: 2-col grid on mobile */
+  .about-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* ============================================================
+   PROJECTS PAGE — Mobile layout
+   ============================================================ */
+@media (max-width: 767px) {
+  /* Projects grid: single col on mobile */
+  .projects-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ============================================================
+   CONTACT PAGE — Form and wizard fixes
+   ============================================================ */
+@media (max-width: 767px) {
+  /* Contact wizard step nav: scroll horizontally */
+  .wizard-step-nav {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap !important;
+    padding-bottom: 4px;
+  }
+
+  /* Form inputs: full-width, min 48px touch target */
+  .form-input,
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea,
+  select {
+    width: 100% !important;
+    min-height: 48px;
+    font-size: 16px !important; /* Prevent iOS zoom */
+  }
+
+  textarea {
+    min-height: 100px;
+  }
+}
+
+/* ============================================================
+   INQUIRY TRAY — Prevent any mobile overflow
+   ============================================================ */
+#beton-floating-inquiry-tray {
+  max-width: 288px; /* Always stays compact, never full-width */
+}
+
+/* ============================================================
+   GLOBAL TOUCH TARGETS — All interactive elements ≥ 44px
+   ============================================================ */
+@media (max-width: 1023px) {
+  /* Ensure all buttons and links have enough tap area */
+  nav a,
+  header a,
+  header button,
+  .pagination-btn,
+  .category-filter,
+  .ip-filter {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* ============================================================
+   PREVENT HORIZONTAL SCROLL — Universal safeguard
+   ============================================================ */
+html, body {
+  overflow-x: hidden;
+}
+
+.beton-page-root {
+  overflow-x: hidden;
+}
+
+
+

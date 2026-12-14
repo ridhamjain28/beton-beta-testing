@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Projects | Beton Lighting</title>
-<link href="favicons/favicon.ico" rel="icon" sizes="any"/>
-<link href="favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
-<link href="favicons/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="favicons/manifest.webmanifest" rel="manifest"/>
-<meta content="Case studies and supplied lighting projects by Beton Lighting, premier manufacturer in Surat, Gujarat." name="description"/>
-<script defer="" src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-<script defer="" src="inquiry-tray.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link rel="icon" href="favicons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+<link rel="apple-touch-icon" href="favicons/apple-touch-icon.png">
+<link rel="manifest" href="favicons/manifest.webmanifest">
+<meta name="description" content="Case studies and supplied lighting projects by Beton Lighting, premier manufacturer in Surat, Gujarat."/>
+<link rel="stylesheet" href="styles.css">
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<script src="inquiry-tray.js" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
 <style>
     :root {
         --bg-cream: #FEFEFE;
@@ -63,27 +63,65 @@
         }
     }
 </style>
-<link href="styles.css" rel="stylesheet"><link href="editorial.css" rel="stylesheet"/>
-<script defer="" src="site-ui.js"></script><script defer="" src="site-settings.js"></script></head>
-<body class="beton-site" data-page="projects">
-<div class="editorial-site-shell">
-
-<!-- site-header:start -->
-<a class="skip-link" href="#main-content">Skip to content</a>
-<header class="editorial-header">
-<a class="editorial-logo" href="index.html" aria-label="Beton home"><img src="Beton_logo.webp" width="54" height="50" alt="Beton"/></a>
-<nav class="editorial-primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="applications.html">Applications</a><a href="projects.html">Projects</a><a href="resources.html">Resources</a></nav>
-<div class="editorial-header-actions"><a class="header-contact" href="contact.html">Contact Us</a><button type="button" class="editorial-menu-toggle" aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog">Menu <span class="menu-mark" aria-hidden="true"></span></button></div>
+</head>
+<body>
+<div class="beton-page-root max-w-[1440px] mx-auto relative min-h-screen bg-[#FEFEFE]">
+<header class="sticky top-0 z-50 bg-[#FEFEFE]/95 backdrop-blur-sm border-b border-[#134095]/15 h-20 flex items-center px-8 lg:px-16 justify-between">
+<div class="flex-1">
+<a class="flex items-center" href="index.html"><img alt="Beton" class="h-12 object-contain" src="Beton_logo.webp" onerror="this.src='Beton_logo.jpg'"/></a>
+</div>
+<nav class="hidden lg:flex items-center gap-10 flex-none">
+<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="index.html">Home</a>
+<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="about.html">About</a>
+<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="products.html">Products</a>
+<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="applications.html">Applications</a>
+<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors text-[#EF7F1A]" href="projects.html">Projects</a>
+<a class="text-[10px] uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="resources.html">Resources</a>
+</nav>
+<div class="flex-1 hidden lg:flex justify-end items-center gap-6">
+<a class="px-5 py-2 border border-[#EF7F1A] text-[#EF7F1A] text-[10px] uppercase tracking-[0.2em] hover:bg-[#EF7F1A] hover:text-white transition-colors duration-500" href="contact.html">Contact Us</a>
+</div>
+<div class="flex-1 flex lg:hidden justify-end items-center">
+<button class="text-2xl text-[#134095] focus:outline-none" id="mobile-menu-btn" aria-label="Open Menu">
+<iconify-icon class="pointer-events-none" icon="heroicons:bars-3-20-solid"></iconify-icon>
+</button>
+</div>
 </header>
-<dialog class="editorial-menu" id="site-menu" aria-label="Site navigation">
-<div class="menu-top"><span>Beton Lighting</span><button class="menu-close" type="button">Close <span aria-hidden="true">Ã—</span></button></div>
-<nav class="menu-links" aria-label="All pages"><a href="index.html"><span>01</span>Home</a><a href="about.html"><span>02</span>About</a><a href="products.html"><span>03</span>Products</a><a href="applications.html"><span>04</span>Applications</a><a href="projects.html"><span>05</span>Projects</a><a href="resources.html"><span>06</span>Resources</a><a href="contact.html"><span>07</span>Contact Us</a></nav>
-<div class="menu-bottom"><p>Lighting Beyond Eternity.</p><a href="mailto:info@betonlighting.com">info@betonlighting.com</a></div>
-</dialog>
-<!-- site-header:end -->
-
-<main id="main-content" tabindex="-1">
-<section class="px-8 lg:px-16 py-16 md:py-24 border-b border-[var(--border-neutral)] editorial-page-intro">
+<div class="fixed inset-0 bg-[#FEFEFE]/95 backdrop-blur-md z-[100] flex flex-col justify-center items-center opacity-0 pointer-events-none transition-opacity duration-300" id="mobile-menu-overlay">
+<button class="absolute top-6 right-8 text-3xl text-[#134095] focus:outline-none" id="mobile-menu-close" aria-label="Close Menu">
+<iconify-icon icon="heroicons:x-mark-20-solid"></iconify-icon>
+</button>
+<div class="flex flex-col items-center gap-8 text-center">
+<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="index.html">Home</a>
+<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="about.html">About</a>
+<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="products.html">Products</a>
+<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="applications.html">Applications</a>
+<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors text-[#EF7F1A]" href="projects.html">Projects</a>
+<a class="text-lg uppercase tracking-[0.2em] font-medium hover:text-[#EF7F1A] transition-colors" href="resources.html">Resources</a>
+<a class="mt-4 px-8 py-3 border border-[#EF7F1A] text-[#EF7F1A] text-sm uppercase tracking-[0.2em] hover:bg-[#EF7F1A] hover:text-white transition-colors duration-500" href="contact.html">Contact Us</a>
+</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('mobile-menu-btn');
+    const close = document.getElementById('mobile-menu-close');
+    const overlay = document.getElementById('mobile-menu-overlay');
+    if (btn && close && overlay) {
+        btn.addEventListener('click', () => {
+            overlay.classList.remove('opacity-0', 'pointer-events-none');
+            overlay.classList.add('opacity-100', 'pointer-events-auto');
+            document.body.style.overflow = 'hidden';
+        });
+        close.addEventListener('click', () => {
+            overlay.classList.remove('opacity-100', 'pointer-events-auto');
+            overlay.classList.add('opacity-0', 'pointer-events-none');
+            document.body.style.overflow = '';
+        });
+    }
+});
+</script>
+<main>
+<section class="px-8 lg:px-16 py-16 md:py-24 border-b border-[var(--border-neutral)]">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-end">
 <div class="lg:col-span-7">
 <span class="project-label text-[#EF7F1A] block mb-5">Project Case Studies</span>
@@ -99,9 +137,9 @@
 <section class="px-8 lg:px-16 py-12 md:py-20 border-b border-[var(--border-neutral)]">
 <div class="space-y-12" id="projects-grid">
 <!-- Case Study 1 -->
-<article class="project-card border border-[var(--border-neutral)] bg-white scroll-mt-24 editorial-project" id="residence">
+<article id="residence" class="project-card border border-[var(--border-neutral)] bg-white scroll-mt-24">
 <div class="aspect-[16/10] overflow-hidden">
-<img alt="Premium residence with warm layered lighting" class="project-image w-full h-full object-cover" decoding="async" height="1223" loading="lazy" src="assets/images/applications/residential-living.jpg" width="1920"/>
+<img alt="Premium residence with warm layered lighting" class="project-image w-full h-full object-cover" src="assets/images/applications/residential-living.jpg" loading="lazy"/>
 </div>
 <div class="p-6 md:p-8">
 <span class="project-label text-[#EF7F1A] block mb-3">Case Study Format / Residence</span>
@@ -115,10 +153,11 @@
 <div><span class="project-label text-[#134095]/70 block mb-2">Specification Output</span><p class="text-sm text-[#374151]">Shortlist, finish preferences, and enquiry-ready notes</p></div>
 </div>
 </article>
+
 <!-- Case Study 2 -->
-<article class="project-card border border-[var(--border-neutral)] bg-white scroll-mt-24 editorial-project" id="showroom">
+<article id="showroom" class="project-card border border-[var(--border-neutral)] bg-white scroll-mt-24">
 <div class="aspect-[16/10] overflow-hidden">
-<img alt="Commercial showroom with high accent contrast" class="project-image w-full h-full object-cover" decoding="async" height="1536" loading="lazy" src="assets/images/temporary/beton-architectural-space.webp" width="2470"/>
+<img alt="Commercial showroom with high accent contrast" class="project-image w-full h-full object-cover" src="assets/images/temporary/beton-architectural-space.webp" loading="lazy"/>
 </div>
 <div class="p-6 md:p-8">
 <span class="project-label text-[#EF7F1A] block mb-3">Case Study Format / Commercial</span>
@@ -132,10 +171,11 @@
 <div><span class="project-label text-[#134095]/70 block mb-2">Specification Output</span><p class="text-sm text-[#374151]">Dimming compatibility notes and driver calculations</p></div>
 </div>
 </article>
+
 <!-- Case Study 3 -->
-<article class="project-card border border-[var(--border-neutral)] bg-white scroll-mt-24 editorial-project" id="gallery">
+<article id="gallery" class="project-card border border-[var(--border-neutral)] bg-white scroll-mt-24">
 <div class="aspect-[16/10] overflow-hidden">
-<img alt="Horizon Design Studio &amp; Gallery" class="project-image w-full h-full object-cover" decoding="async" height="854" loading="lazy" src="assets/images/applications/commercial-showroom.jpg" width="1280"/>
+<img alt="Horizon Design Studio &amp; Gallery" class="project-image w-full h-full object-cover" src="assets/images/applications/commercial-showroom.jpg" loading="lazy"/>
 </div>
 <div class="p-6 md:p-8">
 <span class="project-label text-[#EF7F1A] block mb-3">Case Study Format / Studio &amp; Gallery</span>
@@ -152,20 +192,11 @@
 </div>
 </section>
 </main>
-<!-- site-footer:start -->
-<footer class="editorial-footer">
-<div class="footer-inner">
+<footer class="site-footer py-12 md:py-24 px-8 lg:px-16 bg-[#134095] text-[#FEFEFE]">
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-24">
-<div class="col-span-1 lg:col-span-1">
-<a class="footer-logo-link block mb-8" href="index.html"><img alt="Beton" class="footer-logo h-14 object-contain rounded" decoding="async" height="2186" src="Beton_logo.webp" width="2386"/></a>
-<p class="text-xs leading-relaxed text-[#FEFEFE]/90 max-w-xs mb-4">Architectural lighting solutions designed for longevity, performance, and aesthetic purity. Based in India, illuminating the world.</p>
-<p class="text-xs text-[#FEFEFE]/90 mb-8 font-medium">Have questions? Ask us at <a class="text-[#EF7F1A] hover:underline font-semibold transition-colors" href="mailto:info@betonlighting.com">info@betonlighting.com</a></p>
-<div class="flex gap-6">
-<a aria-label="Instagram" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.instagram.com/beton_lighting" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:instagram"></iconify-icon></a>
-<a aria-label="Facebook" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.facebook.com/share/1Dmq8ha2n7" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:facebook"></iconify-icon></a>
-<a aria-label="Email" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="mailto:info@betonlighting.com"><iconify-icon class="text-xl" icon="mdi:email"></iconify-icon></a>
-<a aria-label="Location" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://maps.app.goo.gl/ns9xnbYXUZdAXLPT6" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:map-marker"></iconify-icon></a>
-</div>
+<div>
+<a class="footer-logo-link block mb-8" href="index.html"><img alt="Beton" class="footer-logo h-14 object-contain rounded" src="Beton_logo.webp"/></a>
+<p class="text-xs leading-relaxed text-[#FEFEFE]/90 max-w-xs mb-4">Architectural lighting solutions designed for longevity, performance, and aesthetic purity.</p>
 </div>
 <div>
 <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Portfolio</h4>
@@ -173,45 +204,26 @@
 <li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Indoor Lighting</a></li>
 <li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Outdoor Systems</a></li>
 <li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Magnetic Tracks</a></li>
-<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">New Arrivals</a></li>
 </ul>
 </div>
 <div>
 <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Resources</h4>
 <ul class="space-y-4">
-<li data-when="price-list-public" hidden><a class="text-xs text-[#EF7F1A] font-semibold hover:underline transition-colors" href="price-list.html">Interactive Price List (3D)</a></li>
+<li><a class="text-xs text-[#EF7F1A] font-semibold hover:underline transition-colors" href="price-list.html">Interactive Price List (3D)</a></li>
 <li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="resources.html">Digital Catalogues &amp; Resources</a></li>
-<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Technical Datasheets</a></li>
-<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Installation Guides</a></li>
-<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Warranty Policy</a></li>
 </ul>
 </div>
 <div>
-<h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Newsletter</h4>
-<p class="text-xs text-[#FEFEFE]/90 mb-6">Subscribe for updates on our latest projects and architectural innovations.</p>
-<form class="relative flex border-b border-[#EF7F1A]/30 pb-2 w-full" id="newsletter-form">
-<input name="access_key" type="hidden" value="d3fc88dd-15fc-46ad-b02a-0bba498f0718"/>
-<input name="subject" type="hidden" value="New Newsletter Subscription"/>
-<input name="from_name" type="hidden" value="Beton Website Newsletter"/>
-<input id="newsletter-message" name="message" type="hidden" value="for newsletter subscription request"/>
-<input aria-label="Email address" autocomplete="email" class="bg-transparent border-none text-xs w-full focus:outline-none placeholder:text-white/90 text-white" id="newsletter-email" name="email" placeholder="Email address" required="" type="email"/>
-<button aria-label="Submit newsletter subscription" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" type="submit"><iconify-icon icon="lucide:arrow-right"></iconify-icon></button>
-</form>
+<h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Contact</h4>
+<p class="text-xs text-[#FEFEFE]/90">info@betonlighting.com</p>
 </div>
 </div>
-<div class="footer-legal-links">
-
-<div class="flex gap-10">
-<a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="privacy.html">Privacy</a>
-<a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="terms.html">Terms</a>
-<a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="legal.html">Legal</a>
-</div>
-</div>
-</div>
-<p class="footer-copyright" id="site-copyright">Â© <span data-current-year="">2026</span> Beton Lighting. All Rights Reserved.</p></footer>
-<!-- site-footer:end -->
+</footer>
 <!-- Mobile Sticky Enquiry Bar -->
-
+<div class="beton-sticky-enquiry" aria-label="Quick enquiry actions">
+  <a class="secondary" href="tel:+919909912897"><iconify-icon icon="lucide:phone"></iconify-icon><span>Call Us</span></a>
+  <a class="primary" href="contact.html"><iconify-icon icon="lucide:send"></iconify-icon><span>Contact Us</span></a>
 </div>
-<script defer="" src="newsletter.js"></script></body>
+</div>
+</body>
 </html>
