@@ -95,9 +95,21 @@ CREATE POLICY "Allow admin manage documents" ON documents FOR ALL USING (auth.ro
 
 ---
 
-## 4. Admin Dashboard Integration (`adminadmin.html`)
+## 4. Admin Dashboard (planned: `admin.html`)
 
-The admin portal at `src/adminadmin.html` connects directly to Supabase via `@supabase/supabase-js` (or `supabase-client.js` module):
-- **Products Tab**: Allows full CRUD operations on lighting fixtures and uploading product image assets.
-- **Documents Tab**: Allows uploading new PDF catalogues/price lists to the `product-images` storage bucket, creating matching `documents` records, toggling visibility, and deleting outdated files.
-- **Inquiries Tab**: Views submitted customer messages and newsletter signups.
+The legacy prototype `adminadmin.html` has been retired to `bin/src/adminadmin.html`. It
+shipped no authentication and lived inside the Vercel output directory, so anyone with
+the URL could edit the catalogue. Do not redeploy it.
+
+The replacement admin is a to-do item, not an existing feature. Its intended shape:
+
+- **Auth**: real Supabase Auth, email + password, no shared secret in the page.
+- **Products tab**: full CRUD on the fixture catalogue plus image upload to Storage.
+- **Documents tab**: upload catalogues, toggle visibility, and control the price-list
+  switch (`site_settings.price_list_public`) that gates `price-list.html`.
+- **Enquiries tab**: read submitted enquiries and export them as CSV.
+
+Until that page exists, all catalogue and document changes are made directly in the
+Supabase table editor. The row-level security policies in `setup.sql` are what protect
+the data, because the anon key ships to every browser.
+

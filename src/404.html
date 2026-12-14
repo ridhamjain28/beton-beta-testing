@@ -12,10 +12,10 @@
 <!-- Fonts & Icons -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <script defer="" src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
 <!-- Styles -->
-<link href="styles.css" rel="stylesheet">
+<link href="styles.css" rel="stylesheet"/>
 <style>
         body {
             font-family: 'Montserrat', sans-serif;
@@ -23,21 +23,25 @@
             color: #134095;
         }
     </style>
-<link rel="stylesheet" href="editorial.css"/>
-<script defer src="site-ui.js"></script></head>
+<link href="editorial.css" rel="stylesheet">
+<script defer="" src="site-ui.js"></script><script defer="" src="site-settings.js"></script></head>
 <body class="min-h-screen flex flex-col justify-between bg-[#FEFEFE] beton-site" data-page="404">
 <!-- Navigation Header -->
+
+<!-- site-header:start -->
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="editorial-header">
-<a aria-label="Beton — Home" class="editorial-logo" href="index.html"><img alt="Beton" decoding="async" height="2186" src="Beton_logo.webp" width="2386"/></a>
-<nav aria-label="Primary" class="editorial-primary-nav"><a href="products.html">Products</a><a href="applications.html">Applications</a><a href="projects.html">Projects</a></nav>
-<div class="editorial-header-actions"><a class="header-contact" href="contact.html">Contact Us <span aria-hidden="true">↗</span></a><button aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" class="editorial-menu-toggle" type="button"><span>Menu</span><span aria-hidden="true" class="menu-mark"></span></button></div>
+<a class="editorial-logo" href="index.html" aria-label="Beton home"><img src="Beton_logo.webp" width="54" height="50" alt="Beton"/></a>
+<nav class="editorial-primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="applications.html">Applications</a><a href="projects.html">Projects</a><a href="resources.html">Resources</a></nav>
+<div class="editorial-header-actions"><a class="header-contact" href="contact.html">Contact Us</a><button type="button" class="editorial-menu-toggle" aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog">Menu <span class="menu-mark" aria-hidden="true"></span></button></div>
 </header>
-<dialog aria-labelledby="menu-title" class="editorial-menu" id="site-menu">
-<div class="menu-top"><span id="menu-title">Explore Beton</span><button aria-label="Close menu" class="menu-close" type="button">Close <span aria-hidden="true">×</span></button></div>
-<nav aria-label="All pages" class="menu-links"><a href="products.html"><span>01</span>Products</a><a href="applications.html"><span>02</span>Applications</a><a href="projects.html"><span>03</span>Projects</a><a href="about.html"><span>04</span>About</a><a href="resources.html"><span>05</span>Resources</a><a href="professionals.html"><span>06</span>For Professionals</a><a href="contact.html"><span>07</span>Contact Us</a><a href="index.html"><span>08</span>Home</a></nav>
+<dialog class="editorial-menu" id="site-menu" aria-label="Site navigation">
+<div class="menu-top"><span>Beton Lighting</span><button class="menu-close" type="button">Close <span aria-hidden="true">×</span></button></div>
+<nav class="menu-links" aria-label="All pages"><a href="index.html"><span>01</span>Home</a><a href="about.html"><span>02</span>About</a><a href="products.html"><span>03</span>Products</a><a href="applications.html"><span>04</span>Applications</a><a href="projects.html"><span>05</span>Projects</a><a href="resources.html"><span>06</span>Resources</a><a href="contact.html"><span>07</span>Contact Us</a></nav>
 <div class="menu-bottom"><p>Lighting Beyond Eternity.</p><a href="mailto:info@betonlighting.com">info@betonlighting.com</a></div>
 </dialog>
+<!-- site-header:end -->
+
 <!-- 404 Hero Content -->
 <main class="flex-1 flex flex-col items-center justify-center text-center px-6 py-16 max-w-3xl mx-auto" id="main-content" tabindex="-1">
 <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#134095]/5 text-[#134095] rounded-full text-xs font-mono font-bold mb-6 border border-[#134095]/15">
@@ -62,8 +66,61 @@
 </div>
 </main>
 <!-- Footer -->
+<!-- site-footer:start -->
 <footer class="editorial-footer">
-        © 2026 BETON LIGHTING. All rights reserved.
-    </footer>
-</body>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-24">
+<div class="col-span-1 lg:col-span-1">
+<a class="footer-logo-link block mb-8" href="index.html"><img alt="Beton" class="footer-logo h-14 object-contain rounded" decoding="async" height="2186" src="Beton_logo.webp" width="2386"/></a>
+<p class="text-xs leading-relaxed text-[#FEFEFE]/90 max-w-xs mb-4">Architectural lighting solutions designed for longevity, performance, and aesthetic purity. Based in India, illuminating the world.</p>
+<p class="text-xs text-[#FEFEFE]/90 mb-8 font-medium">Have questions? Ask us at <a class="text-[#EF7F1A] hover:underline font-semibold transition-colors" href="mailto:info@betonlighting.com">info@betonlighting.com</a></p>
+<div class="flex gap-6">
+<a aria-label="Instagram" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.instagram.com/beton_lighting" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:instagram"></iconify-icon></a>
+<a aria-label="Facebook" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://www.facebook.com/share/1Dmq8ha2n7" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:facebook"></iconify-icon></a>
+<a aria-label="Email" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="mailto:info@betonlighting.com"><iconify-icon class="text-xl" icon="mdi:email"></iconify-icon></a>
+<a aria-label="Location" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" href="https://maps.app.goo.gl/ns9xnbYXUZdAXLPT6" rel="noopener noreferrer" target="_blank"><iconify-icon class="text-xl" icon="mdi:map-marker"></iconify-icon></a>
+</div>
+</div>
+<div>
+<h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Portfolio</h4>
+<ul class="space-y-4">
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Indoor Lighting</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Outdoor Systems</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Magnetic Tracks</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">New Arrivals</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Resources</h4>
+<ul class="space-y-4">
+<li data-when="price-list-public" hidden><a class="text-xs text-[#EF7F1A] font-semibold hover:underline transition-colors" href="price-list.html">Interactive Price List (3D)</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="resources.html">Digital Catalogues &amp; Resources</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Technical Datasheets</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Installation Guides</a></li>
+<li><a class="text-xs text-[#FEFEFE]/90 hover:text-white transition-colors" href="products.html">Warranty Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-[10px] uppercase tracking-[0.3em] font-bold mb-10 text-[#FEFEFE]/90">Newsletter</h4>
+<p class="text-xs text-[#FEFEFE]/90 mb-6">Subscribe for updates on our latest projects and architectural innovations.</p>
+<form class="relative flex border-b border-[#EF7F1A]/30 pb-2 w-full" id="newsletter-form">
+<input name="access_key" type="hidden" value="d3fc88dd-15fc-46ad-b02a-0bba498f0718"/>
+<input name="subject" type="hidden" value="New Newsletter Subscription"/>
+<input name="from_name" type="hidden" value="Beton Website Newsletter"/>
+<input id="newsletter-message" name="message" type="hidden" value="for newsletter subscription request"/>
+<input aria-label="Email address" autocomplete="email" class="bg-transparent border-none text-xs w-full focus:outline-none placeholder:text-white/90 text-white" id="newsletter-email" name="email" placeholder="Email address" required="" type="email"/>
+<button aria-label="Submit newsletter subscription" class="text-[#EF7F1A] hover:text-[#EF7F1A]/80 transition-colors" type="submit"><iconify-icon icon="lucide:arrow-right"></iconify-icon></button>
+</form>
+</div>
+</div>
+<div class="footer-legal-links">
+
+<div class="flex gap-10">
+<a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="privacy.html">Privacy</a>
+<a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="terms.html">Terms</a>
+<a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="legal.html">Legal</a>
+</div>
+</div>
+<p class="footer-copyright" id="site-copyright">© <span data-current-year="">2026</span> Beton Lighting. All Rights Reserved.</p></footer>
+<!-- site-footer:end -->
+<script defer="" src="newsletter.js"></script><script defer="" src="inquiry-tray.js"></script></body>
 </html>

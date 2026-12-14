@@ -21,6 +21,9 @@
     menu.addEventListener('click', event => {
       if (event.target.closest('a')) menu.close();
     });
+    matchMedia('(min-width: 1024px)').addEventListener('change', event => {
+      if (event.matches && menu.open) menu.close();
+    });
   }
   const currentPage = location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('.editorial-header a, .menu-links a').forEach(link => {
@@ -28,18 +31,10 @@
   });
   document.querySelectorAll('[data-current-year]').forEach(el => el.textContent = new Date().getFullYear());
 
-  // Document cards are generated later by the existing library code.
-  const library = document.getElementById('doc-grid');
-  if (library) {
-    const enhanceCards = () => library.querySelectorAll('.doc-card:not([tabindex])').forEach(card => {
-      card.tabIndex = 0;
-      card.setAttribute('role', 'button');
-      card.setAttribute('aria-label', `Open ${card.dataset.name || 'document'}`);
-      card.addEventListener('keydown', event => {
-        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); card.click(); }
-      });
-    });
-    new MutationObserver(enhanceCards).observe(library, { childList: true });
-    enhanceCards();
+  const copyright = document.getElementById('site-copyright');
+  if (copyright) {
+    new IntersectionObserver(([entry]) => {
+      document.body.classList.toggle('copyright-visible', entry.isIntersecting);
+    }).observe(copyright);
   }
 })();
