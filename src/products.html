@@ -24,7 +24,7 @@
 <div class="editorial-header-actions"><a class="header-contact" href="contact.html">Contact Us</a><button type="button" class="editorial-menu-toggle" aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog">Menu <span class="menu-mark" aria-hidden="true"></span></button></div>
 </header>
 <dialog class="editorial-menu" id="site-menu" aria-label="Site navigation">
-<div class="menu-top"><span>Beton Lighting</span><button class="menu-close" type="button">Close <span aria-hidden="true">×</span></button></div>
+<div class="menu-top"><span>Beton Lighting</span><button class="menu-close" type="button">Close <span aria-hidden="true">Ã—</span></button></div>
 <nav class="menu-links" aria-label="All pages"><a href="index.html"><span>01</span>Home</a><a href="about.html"><span>02</span>About</a><a href="products.html"><span>03</span>Products</a><a href="applications.html"><span>04</span>Applications</a><a href="projects.html"><span>05</span>Projects</a><a href="resources.html"><span>06</span>Resources</a><a href="contact.html"><span>07</span>Contact Us</a></nav>
 <div class="menu-bottom"><p>Lighting Beyond Eternity.</p><a href="mailto:info@betonlighting.com">info@betonlighting.com</a></div>
 </dialog>
@@ -36,7 +36,7 @@
 <a class="hover:text-[#EF7F1A] transition-colors" href="index.html" id="breadcrumb-home">Home</a><iconify-icon class="text-[8px]" icon="lucide:chevron-right"></iconify-icon><span class="text-[#134095]">Architectural Products</span>
 </nav>
 <div class="flex flex-col lg:flex-row gap-16">
-<div class="collection-heading"><h1>Architectural Products</h1><p id="product-result-count" role="status"></p></div><div class="collection-toolbar"><label class="product-search"><span class="sr-only">Search products</span><input autocomplete="off" id="product-search" placeholder="Search products…" type="search"/></label><button aria-controls="filter-dialog" aria-expanded="false" aria-haspopup="dialog" id="open-filters" type="button">Filters <span id="active-filter-count"></span></button><div aria-label="Product view" class="view-switch" role="group"><button aria-label="One product per row" aria-pressed="true" data-grid-view="large" type="button">1</button><button aria-label="Two products per row" aria-pressed="false" data-grid-view="compact" type="button">2</button></div></div><div class="active-filters" id="active-filters"></div><div class="product-layout"><aside class="product-filters" id="product-filters"><div class="filter-heading"><h2 id="filter-title">Filters</h2><button id="clear-filters" type="button">Clear filters</button></div>
+<div class="collection-heading"><h1>Architectural Products</h1><p id="product-result-count" role="status"></p></div><div class="collection-toolbar"><label class="product-search"><span class="sr-only">Search products</span><input autocomplete="off" id="product-search" placeholder="Search productsâ€¦" type="search"/></label><button aria-controls="filter-dialog" aria-expanded="false" aria-haspopup="dialog" id="open-filters" type="button">Filters <span id="active-filter-count"></span></button><div aria-label="Product view" class="view-switch" role="group"><button aria-label="One product per row" aria-pressed="true" data-grid-view="large" type="button">1</button><button aria-label="Two products per row" aria-pressed="false" data-grid-view="compact" type="button">2</button></div></div><div class="active-filters" id="active-filters"></div><div class="product-layout"><aside class="product-filters" id="product-filters"><div class="filter-heading"><h2 id="filter-title">Filters</h2><button id="clear-filters" type="button">Clear filters</button></div>
 <div class="space-y-6">
 <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold border-b border-[var(--border-neutral)] pb-2">Categories</h4>
 <ul class="space-y-3" id="category-filters">
@@ -67,15 +67,15 @@
 <div class="space-y-3">
 <label class="flex items-center gap-3 cursor-pointer group optics-filter" data-optics="narrow">
 <input class="checkbox-circle-blue" type="checkbox"/>
-<span class="text-[10px] uppercase tracking-widest text-[#134095]/90 filter-text font-medium">Narrow (15°-24°)</span>
+<span class="text-[10px] uppercase tracking-widest text-[#134095]/90 filter-text font-medium">Narrow (15Â°-24Â°)</span>
 </label>
 <label class="flex items-center gap-3 cursor-pointer group optics-filter" data-optics="medium">
 <input class="checkbox-circle-blue" type="checkbox"/>
-<span class="text-[10px] uppercase tracking-widest text-[#134095]/90 filter-text font-medium">Medium (36°)</span>
+<span class="text-[10px] uppercase tracking-widest text-[#134095]/90 filter-text font-medium">Medium (36Â°)</span>
 </label>
 <label class="flex items-center gap-3 cursor-pointer group optics-filter" data-optics="wide">
 <input class="checkbox-circle-blue" type="checkbox"/>
-<span class="text-[10px] uppercase tracking-widest text-[#134095]/90 filter-text font-medium">Wide (60°+)</span>
+<span class="text-[10px] uppercase tracking-widest text-[#134095]/90 filter-text font-medium">Wide (60Â°+)</span>
 </label>
 </div>
 </div>
@@ -98,7 +98,7 @@
 <!-- Loading State -->
 <div class="col-span-full py-16 flex flex-col items-center justify-center gap-4 text-center" id="grid-loader">
 <iconify-icon class="text-3xl text-[#134095]" icon="line-md:loading-loop"></iconify-icon>
-<span class="text-xs uppercase tracking-[0.2em] text-[#134095] font-bold">Loading Products Collection…</span>
+<span class="text-xs uppercase tracking-[0.2em] text-[#134095] font-bold">Loading Products Collectionâ€¦</span>
 </div>
 </div>
 <div class="mt-12 border-t border-[#134095]/15 pt-8 flex justify-between items-center w-full" id="pagination-container" style="display: none;">
@@ -112,7 +112,7 @@
 </button>
 </div>
 <p hidden="" id="product-empty">No products match these filters. <button data-clear-filters="" type="button">Clear filters</button></p></div></div>
-</div><dialog aria-labelledby="filter-title" class="filter-dialog" id="filter-dialog"><div class="filter-dialog-top"><span>Products</span><button aria-label="Close filters" id="close-filters" type="button">Close ×</button></div><div id="filter-dialog-body"></div><div class="filter-dialog-actions"><button id="apply-filters" type="button">Show products</button></div></dialog></main>
+</div><dialog aria-labelledby="filter-title" class="filter-dialog" id="filter-dialog"><div class="filter-dialog-top"><span>Products</span><button aria-label="Close filters" id="close-filters" type="button">Close Ã—</button></div><div id="filter-dialog-body"></div><div class="filter-dialog-actions"><button id="apply-filters" type="button">Show products</button></div></dialog></main>
 <!-- TECHNICAL QUALITY & ENGINEERING STANDARDS SHOWCASE -->
 <section class="mt-12 border-t border-[#134095]/15 pt-12 pb-20 md:pb-28 bg-white">
 <div class="px-8 lg:px-16">
@@ -183,7 +183,7 @@
 <div class="grid grid-cols-2 gap-4 text-center text-[10px] mt-auto">
 <div class="p-3 bg-white rounded border border-gray-200">
 <div class="text-[#EF7F1A] font-bold mb-1">Low Glare (Beton)</div>
-<div class="text-[9px] text-gray-500">Deep recessed reflector, cut-off angle &gt; 30°</div>
+<div class="text-[9px] text-gray-500">Deep recessed reflector, cut-off angle &gt; 30Â°</div>
 </div>
 <div class="p-3 bg-gray-100 rounded border border-gray-200">
 <div class="text-gray-600 font-bold mb-1">Standard Light</div>
@@ -223,9 +223,9 @@
 <div class="space-y-2 mb-6">
 <h4 class="text-[10px] uppercase tracking-[0.2em] font-bold text-[#134095]">Key Performance Advantages</h4>
 <ul class="space-y-2 text-xs text-[#374151] leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-[#EF7F1A] font-bold">•</span><span>Seamless continuous lighting runs without visible color tint breaks.</span></li>
-<li class="flex items-start gap-2"><span class="text-[#EF7F1A] font-bold">•</span><span>Single-bin LED chip selection for absolute batch consistency.</span></li>
-<li class="flex items-start gap-2"><span class="text-[#EF7F1A] font-bold">•</span><span>Long-term chromaticity stability across operating temperatures.</span></li>
+<li class="flex items-start gap-2"><span class="text-[#EF7F1A] font-bold">â€¢</span><span>Seamless continuous lighting runs without visible color tint breaks.</span></li>
+<li class="flex items-start gap-2"><span class="text-[#EF7F1A] font-bold">â€¢</span><span>Single-bin LED chip selection for absolute batch consistency.</span></li>
+<li class="flex items-start gap-2"><span class="text-[#EF7F1A] font-bold">â€¢</span><span>Long-term chromaticity stability across operating temperatures.</span></li>
 </ul>
 </div>
 </div>
@@ -239,6 +239,7 @@
 </div></section>
 <!-- site-footer:start -->
 <footer class="editorial-footer">
+<div class="footer-inner">
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-24">
 <div class="col-span-1 lg:col-span-1">
 <a class="footer-logo-link block mb-8" href="index.html"><img alt="Beton" class="footer-logo h-14 object-contain rounded" decoding="async" height="2186" src="Beton_logo.webp" width="2386"/></a>
@@ -291,7 +292,8 @@
 <a class="text-[10px] uppercase tracking-widest text-[#EF7F1A] hover:text-[#EF7F1A]/80" href="legal.html">Legal</a>
 </div>
 </div>
-<p class="footer-copyright" id="site-copyright">© <span data-current-year="">2026</span> Beton Lighting. All Rights Reserved.</p></footer>
+</div>
+<p class="footer-copyright" id="site-copyright">Â© <span data-current-year="">2026</span> Beton Lighting. All Rights Reserved.</p></footer>
 <!-- site-footer:end --></div>
 <script>
     document.querySelectorAll('[data-current-year]').forEach((node) => {

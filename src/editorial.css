@@ -150,8 +150,9 @@ html { scroll-padding-top: calc(var(--header-height) + 16px); }
 .editorial-resources h3 { font-weight: 500; margin-block: 16px; }
 
 /* Shared footer is generated from scripts/templates/site-footer.html. */
-.editorial-footer { padding: 40px var(--page-gutter); border-top: 1px solid var(--beton-hairline); color: var(--beton-ink); background: var(--beton-soft); }
-.editorial-footer > .grid { grid-template-columns: 1fr; gap: 28px; margin: 0; }
+.editorial-footer { padding: 0; border-top: 1px solid var(--beton-hairline); color: var(--beton-ink); background: var(--beton-soft); position: relative; width: 100vw; left: 50%; margin-left: -50vw; }
+.editorial-footer > .grid { grid-template-columns: 1fr; gap: 0; margin: 0; width: 100%; max-width: none; }
+.editorial-footer .footer-inner { max-width: var(--content-width); margin-inline: auto; padding: 40px var(--page-gutter); }
 .editorial-footer :is(a,p,h4,span) { color: var(--beton-body); }
 .editorial-footer p { font-size: 1rem; }
 .editorial-footer a { font-size: .875rem; min-height: 44px; display: inline-flex; align-items: center; }
@@ -163,10 +164,10 @@ html { scroll-padding-top: calc(var(--header-height) + 16px); }
 .editorial-footer input::placeholder { color: var(--beton-muted); }
 .editorial-footer form { border-color: var(--beton-hairline); }
 .editorial-footer form button { min-width: 44px; min-height: 44px; color: var(--beton-cobalt); }
-.editorial-footer > div:not(.grid) { padding-top: 24px; margin-top: 24px; border-color: var(--beton-hairline); align-items: start; }
+.editorial-footer > div:not(.grid) { padding-top: 0; margin-top: 0; border-color: var(--beton-hairline); align-items: start; }
 .editorial-footer .footer-legal-links { display: flex; justify-content: flex-start; border-top: 1px solid var(--beton-hairline); }
 .editorial-footer .footer-legal-links > div { display: flex; gap: 32px; }
-.beton-site .editorial-footer .footer-copyright { margin: 24px 0 0; padding: 0; font-size: .875rem; letter-spacing: 0; text-transform: none; }
+.beton-site .editorial-footer .footer-copyright { margin: 0; padding: 0; font-size: .875rem; letter-spacing: 0; text-transform: none; }
 .copyright-visible .product-sticky-action { display: none; }
 .editorial-contact-links { display: flex; flex-wrap: wrap; gap: 20px; padding: 16px var(--page-gutter); border-top: 1px solid var(--beton-hairline); background: var(--beton-white); }
 .editorial-contact-links a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: .875rem; color: var(--beton-cobalt); }
