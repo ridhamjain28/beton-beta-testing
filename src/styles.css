@@ -376,3 +376,19 @@ html, body {
 .beton-page-root {
   overflow-x: hidden;
 }
+
+/* ============================================================
+   FULL-BLEED FOOTER — No white side/bottom gaps
+   ============================================================ */
+.site-footer {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  margin-left: -50vw;
+  margin-bottom: 0;
+  padding-bottom: 0 !important;
+}
+.site-footer .footer-inner {
+  max-width: 100%;
+  margin-inline: auto;
+}

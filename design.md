@@ -53,6 +53,16 @@ Gujarat, with a strong initial focus on South Gujarat.
 
 ## 2. Design Direction
 
+### Approved A+ direction
+
+September review corrections: shared navigation is Home, About, Products, Applications, Projects, Resources, then a Contact Us button. Desktop has no Menu control; mobile keeps the ordered menu. The Professionals page is retired. Home omits Digital Resources and the Beton Ethos; the ethos belongs on About. Applications use an aligned featured image with two stacked images, followed by three equal cards. The shared footer always includes Interactive Price List (3D), with copyright as its final visible content. A small round cobalt enquiry button opens the list. All document entry points use the same fitted 3D viewer with scroll PDF and native PDF fallbacks.
+
+Use architecture-led editorial composition as the primary direction: approximately 70% A (architectural brand), 15% D (relationships between spaces and products where supported by existing content), 10% B (technical clarity), and 5% C (occasional atmospheric photography). The interface remains light.
+
+The homepage sequence is architecture and brand, applications, projects, products, engineering, professional resources, then company and contact. Use unequal image compositions, restrained typography, sharp controls, and ample space. Keep existing copy, claims, product data, document availability, and destinations intact during this visual redesign.
+
+Mobile catalogue discovery uses search, a user-controlled one/two-column view, and a filter dialog. Product details prioritize the gallery and readable specifications, with a dismissible mobile enquiry action. Shared visual tokens and responsive component rules live in `src/editorial.css`; Tailwind utilities are compiled from `src/input.css` into `src/styles.css`.
+
 ### Core visual character
 
 The website should combine:
