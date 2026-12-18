@@ -1,22 +1,12 @@
 [
   {
-    "image_id": "01",
-    "source_path": "src/assets/images/products/innova.png",
-    "thumbnail": "images/01.webp",
-    "product_name": "",
-    "alt_text": "Black recessed downlight with a deep circular reflector and finned rear housing.",
-    "tagline": "A clean aperture with a deep black reflector.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
     "image_id": "02",
     "source_path": "src/assets/images/products/innova.webp",
     "thumbnail": "images/02.webp",
     "product_name": "",
     "alt_text": "Black recessed downlight with a deep circular reflector and finned rear housing.",
-    "tagline": "A clean aperture with a deep black reflector.",
-    "review_status": "needs review",
+    "tagline": "Spot the details that matter.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -25,8 +15,8 @@
     "thumbnail": "images/03.webp",
     "product_name": "",
     "alt_text": "Round recessed downlight with a white trim, black reflector and side mounting clips.",
-    "tagline": "A crisp white trim frames a dark reflector.",
-    "review_status": "needs review",
+    "tagline": "Frame the light. Focus the space.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -35,8 +25,8 @@
     "thumbnail": "images/04.webp",
     "product_name": "",
     "alt_text": "Round downlight with a silver trim, black reflector and visible yellow light source.",
-    "tagline": "A silver rim around a dark optical chamber.",
-    "review_status": "needs review",
+    "tagline": "A brighter point of focus.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -45,8 +35,8 @@
     "thumbnail": "images/05.webp",
     "product_name": "",
     "alt_text": "Round recessed downlight with a white trim, black reflector and side mounting clips.",
-    "tagline": "A crisp white trim frames a dark reflector.",
-    "review_status": "needs review",
+    "tagline": "Frame the light. Focus the space.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -55,8 +45,8 @@
     "thumbnail": "images/06.webp",
     "product_name": "",
     "alt_text": "White round downlight with a recessed white reflector and dark finned housing.",
-    "tagline": "A white aperture with a softly recessed form.",
-    "review_status": "needs review",
+    "tagline": "Let the light blend into the ceiling.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -65,18 +55,8 @@
     "thumbnail": "images/07.webp",
     "product_name": "",
     "alt_text": "Round downlight with a silver trim, black reflector and visible yellow light source.",
-    "tagline": "A silver rim around a dark optical chamber.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "08",
-    "source_path": "src/assets/images/products/sys-01.png",
-    "thumbnail": "images/08.webp",
-    "product_name": "",
-    "alt_text": "White round downlight with a recessed white reflector and dark finned housing.",
-    "tagline": "A white aperture with a softly recessed form.",
-    "review_status": "needs review",
+    "tagline": "A brighter point of focus.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -85,38 +65,8 @@
     "thumbnail": "images/09.webp",
     "product_name": "",
     "alt_text": "White round downlight with a recessed white reflector and dark finned housing.",
-    "tagline": "A white aperture with a softly recessed form.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "10",
-    "source_path": "src/assets/images/temporary/beton-architectural-space.webp",
-    "thumbnail": "images/10.webp",
-    "product_name": "",
-    "alt_text": "Concrete corridor with parallel lines of ceiling lighting.",
-    "tagline": "",
-    "review_status": "non-product",
-    "notes": ""
-  },
-  {
-    "image_id": "11",
-    "source_path": "src/assets/images/temporary/beton-product-render.webp",
-    "thumbnail": "images/11.webp",
-    "product_name": "",
-    "alt_text": "White round downlight with a recessed reflector and finned rear housing.",
-    "tagline": "A white aperture with a softly recessed form.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "12",
-    "source_path": "src/assets/images/unused/19-BB-P-1.png",
-    "thumbnail": "images/12.webp",
-    "product_name": "",
-    "alt_text": "Black recessed downlight with a circular reflector, yellow light source and finned housing.",
-    "tagline": "A deep black reflector in a compact round form.",
-    "review_status": "needs review",
+    "tagline": "Let the light blend into the ceiling.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -125,8 +75,8 @@
     "thumbnail": "images/13.webp",
     "product_name": "",
     "alt_text": "Black recessed downlight with a circular reflector, yellow light source and finned housing.",
-    "tagline": "A deep black reflector in a compact round form.",
-    "review_status": "needs review",
+    "tagline": "Bring the spotlight to your story.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -135,18 +85,8 @@
     "thumbnail": "images/14.webp",
     "product_name": "",
     "alt_text": "Grey round recessed downlight with a deep reflector and finned rear housing.",
-    "tagline": "A simple circular aperture in a grey finish.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "15",
-    "source_path": "src/assets/images/unused/26-p.png",
-    "thumbnail": "images/15.webp",
-    "product_name": "",
-    "alt_text": "White circular panel downlight with a flat diffuser and side clips.",
-    "tagline": "A broad white diffuser in a round profile.",
-    "review_status": "needs review",
+    "tagline": "Shape the mood, one beam at a time.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -155,8 +95,8 @@
     "thumbnail": "images/16.webp",
     "product_name": "",
     "alt_text": "White circular panel downlight with a flat diffuser and side clips.",
-    "tagline": "A broad white diffuser in a round profile.",
-    "review_status": "needs review",
+    "tagline": "Give every space a softer glow.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -165,128 +105,8 @@
     "thumbnail": "images/17.webp",
     "product_name": "",
     "alt_text": "White square panel downlight with a flat diffuser and a trailing cable.",
-    "tagline": "A clean square profile with a broad diffuser.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "18",
-    "source_path": "src/assets/images/unused/png/19-D-P.png",
-    "thumbnail": "images/18.webp",
-    "product_name": "",
-    "alt_text": "Grey round recessed downlight with a deep reflector and finned rear housing.",
-    "tagline": "A simple circular aperture in a grey finish.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "19",
-    "source_path": "src/assets/images/unused/png/19-D-P.webp",
-    "thumbnail": "",
-    "product_name": "",
-    "alt_text": "Image file is empty or unreadable. Replace before publishing.",
-    "tagline": "",
-    "review_status": "unreadable",
-    "notes": ""
-  },
-  {
-    "image_id": "20",
-    "source_path": "src/assets/images/unused/png/27-p.png",
-    "thumbnail": "images/20.webp",
-    "product_name": "",
-    "alt_text": "White square panel downlight with a flat diffuser and a trailing cable.",
-    "tagline": "A clean square profile with a broad diffuser.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "21",
-    "source_path": "src/assets/images/unused/png/RENDER-1 P-1.png",
-    "thumbnail": "images/21.webp",
-    "product_name": "",
-    "alt_text": "Round recessed downlight with a white trim, black reflector and side mounting clips.",
-    "tagline": "A crisp white trim frames a dark reflector.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "22",
-    "source_path": "src/assets/images/unused/png/RENDER-1 P.png",
-    "thumbnail": "images/22.webp",
-    "product_name": "",
-    "alt_text": "Round recessed downlight with a white trim, black reflector and side mounting clips.",
-    "tagline": "A crisp white trim frames a dark reflector.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "23",
-    "source_path": "src/assets/images/unused/png/RENDER-2 P-3.png",
-    "thumbnail": "images/23.webp",
-    "product_name": "",
-    "alt_text": "White round downlight with a recessed white reflector and dark finned housing.",
-    "tagline": "A white aperture with a softly recessed form.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "24",
-    "source_path": "src/assets/images/unused/RENDER-1 P-5.png",
-    "thumbnail": "images/24.webp",
-    "product_name": "",
-    "alt_text": "Round downlight with a silver trim, black reflector and visible yellow light source.",
-    "tagline": "A silver rim around a dark optical chamber.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "25",
-    "source_path": "src/assets/images/unused/RENDER-1 P-5.webp",
-    "thumbnail": "",
-    "product_name": "",
-    "alt_text": "Image file is empty or unreadable. Replace before publishing.",
-    "tagline": "",
-    "review_status": "unreadable",
-    "notes": ""
-  },
-  {
-    "image_id": "26",
-    "source_path": "src/assets/images/unused/RENDER-22 P.png",
-    "thumbnail": "images/26.webp",
-    "product_name": "",
-    "alt_text": "White round downlight with a recessed white reflector and dark finned housing.",
-    "tagline": "A white aperture with a softly recessed form.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "27",
-    "source_path": "src/assets/images/unused/RENDER-22 P.webp",
-    "thumbnail": "",
-    "product_name": "",
-    "alt_text": "Image file is empty or unreadable. Replace before publishing.",
-    "tagline": "",
-    "review_status": "unreadable",
-    "notes": ""
-  },
-  {
-    "image_id": "28",
-    "source_path": "src/assets/images/unused/RENDER-4 P-2.png",
-    "thumbnail": "images/28.webp",
-    "product_name": "",
-    "alt_text": "Round downlight with a silver trim, black reflector and visible yellow light source.",
-    "tagline": "A silver rim around a dark optical chamber.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "29",
-    "source_path": "src/assets/images/unused/RENDER-4 P-2.webp",
-    "thumbnail": "images/29.webp",
-    "product_name": "",
-    "alt_text": "Round downlight with a silver trim, black reflector and visible yellow light source.",
-    "tagline": "A silver rim around a dark optical chamber.",
-    "review_status": "needs review",
+    "tagline": "A fresh perspective in every square.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -295,28 +115,8 @@
     "thumbnail": "images/30.webp",
     "product_name": "",
     "alt_text": "Round downlight viewed from the front with a black trim and finned housing.",
-    "tagline": "A dark circular aperture with a recessed centre.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "31",
-    "source_path": "src/assets/images/unused/RENDER-5 P.webp",
-    "thumbnail": "",
-    "product_name": "",
-    "alt_text": "Image file is empty or unreadable. Replace before publishing.",
-    "tagline": "",
-    "review_status": "unreadable",
-    "notes": ""
-  },
-  {
-    "image_id": "32",
-    "source_path": "src/assets/images/unused/RENDER-6  P.png",
-    "thumbnail": "images/32.webp",
-    "product_name": "",
-    "alt_text": "Round downlight viewed from the front with a white trim and finned housing.",
-    "tagline": "A clean white aperture with a recessed centre.",
-    "review_status": "needs review",
+    "tagline": "Let the light lead the way.",
+    "review_status": "name pending",
     "notes": ""
   },
   {
@@ -325,138 +125,8 @@
     "thumbnail": "images/33.webp",
     "product_name": "",
     "alt_text": "Round downlight viewed from the front with a white trim and finned housing.",
-    "tagline": "A clean white aperture with a recessed centre.",
-    "review_status": "needs review",
-    "notes": ""
-  },
-  {
-    "image_id": "34",
-    "source_path": "Video/brio_start.png",
-    "thumbnail": "images/34.webp",
-    "product_name": "",
-    "alt_text": "White round downlight viewed from the front against a dark background.",
-    "tagline": "A white circular aperture with a textured reflector.",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "35",
-    "source_path": "Video/brio_start_2.png",
-    "thumbnail": "images/35.webp",
-    "product_name": "",
-    "alt_text": "Rear view of a round downlight showing closely spaced cooling fins.",
-    "tagline": "A compact housing with closely spaced cooling fins.",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "36",
-    "source_path": "Video/clips_ref/part_01_start.png",
-    "thumbnail": "images/36.webp",
-    "product_name": "",
-    "alt_text": "Dark opening frame from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "37",
-    "source_path": "Video/clips_ref/part_02_start.png",
-    "thumbnail": "images/37.webp",
-    "product_name": "",
-    "alt_text": "Close-up of fins from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "38",
-    "source_path": "Video/clips_ref/part_03_start.png",
-    "thumbnail": "images/38.webp",
-    "product_name": "",
-    "alt_text": "Dark transition frame from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "39",
-    "source_path": "Video/clips_ref/part_04_start.png",
-    "thumbnail": "images/39.webp",
-    "product_name": "",
-    "alt_text": "Side view of a white round fixture from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "40",
-    "source_path": "Video/clips_ref/part_05_start.png",
-    "thumbnail": "images/40.webp",
-    "product_name": "",
-    "alt_text": "Exploded fixture view from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "41",
-    "source_path": "Video/clips_ref/part_06_start.png",
-    "thumbnail": "images/41.webp",
-    "product_name": "",
-    "alt_text": "Recessed fixture body from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "42",
-    "source_path": "Video/clips_ref/part_07_start.png",
-    "thumbnail": "images/42.webp",
-    "product_name": "",
-    "alt_text": "Round ceiling aperture from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "43",
-    "source_path": "Video/clips_ref/part_08_start.png",
-    "thumbnail": "images/43.webp",
-    "product_name": "",
-    "alt_text": "Small recessed ceiling light from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "44",
-    "source_path": "Video/clips_ref/part_09_start.png",
-    "thumbnail": "images/44.webp",
-    "product_name": "",
-    "alt_text": "Architectural interior from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "45",
-    "source_path": "Video/clips_ref/part_10_start.png",
-    "thumbnail": "images/45.webp",
-    "product_name": "",
-    "alt_text": "Interior lighting scene from a Philips reference video.",
-    "tagline": "",
-    "review_status": "reference only",
-    "notes": ""
-  },
-  {
-    "image_id": "46",
-    "source_path": "Video/clips_ref/part_11_start.png",
-    "thumbnail": "images/46.webp",
-    "product_name": "",
-    "alt_text": "Philips logo frame from a reference video.",
-    "tagline": "",
-    "review_status": "reference only",
+    "tagline": "A clean finish for every ceiling.",
+    "review_status": "name pending",
     "notes": ""
   }
 ]

@@ -1,9 +1,9 @@
 # Product image review
 
-Open `product-image-inventory.csv` in Excel. Each row has an image ID, original path, thumbnail path, blank product name, proposed alt text and tagline. Edit the name, alt text, tagline and notes as needed. Keep the image IDs and source paths unchanged.
+Share `product-review-for-family.xlsx` with your father. It contains embedded images, editable product names, proposed advertising taglines and a notes column. No separate image folder is needed.
 
-Use the numbered files in `images/` or the contact sheets to identify each row. Different file formats and repeated views may refer to the same product. Give those rows the same product name and note any preferred image in `notes`.
+Enter the actual product names in the blue cells and edit taglines as needed. Different views may show the same product. Use the same name for those rows and note the related image IDs.
 
-Rows marked `unreadable` need a replacement file. Rows marked `reference only` come from local video frames and need confirmation of usage rights before any website use. The architectural scene is marked `non-product`.
+The workbook contains 13 distinct views. Duplicate PNG and WebP versions were moved to `bin/product-image-review-dedup/` under the project deletion policy. `duplicate-review.csv` records the original IDs and retained views. Unreadable files, the architectural scene and video reference frames are excluded from the family workbook.
 
-The JSON is a snapshot of the initial review. The edited CSV will be the source for the next catalogue update after the names and image groupings are confirmed. No product names or specifications have been published from this review.
+`product-image-inventory.csv` and `.json` retain source paths and accessibility text for website use. Return the edited workbook for the catalogue update. Product names and specifications have not been published from this review.
