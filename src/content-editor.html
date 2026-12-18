@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content editor | Beton Lighting</title>
+  <link rel="stylesheet" href="content-editor.css">
+  <script src="content-editor.js" defer></script>
+</head>
+<body>
+  <header class="editor-header">
+    <div><span class="eyebrow">Beton Lighting</span><h1>Content editor</h1></div>
+    <a href="index.html">View website</a>
+  </header>
+  <main>
+    <p class="notice">Drafts are saved on this device. Live publishing is not connected.</p>
+    <section class="panel" aria-labelledby="new-title">
+      <h2 id="new-title">Create or edit content</h2>
+      <label for="content-type">What would you like to edit?</label>
+      <select id="content-type">
+        <option value="product">Product</option>
+        <option value="application">Application</option>
+        <option value="project">Project</option>
+        <option value="resource">Resource or PDF</option>
+      </select>
+      <details class="prompt-panel" open>
+        <summary>Prepare text with ChatGPT</summary>
+        <p>Copy the prompt into ChatGPT. Add your photos there and paste your rough notes below, or add them in ChatGPT.</p>
+        <label for="raw-notes">Rough notes for ChatGPT</label>
+        <textarea id="raw-notes" rows="3" placeholder="Paste your existing information here"></textarea>
+        <label for="prompt">Copyable prompt</label>
+        <textarea id="prompt" rows="9" readonly></textarea>
+        <button type="button" id="copy-prompt">Copy ChatGPT prompt</button>
+        <label for="ai-output">Paste ChatGPT’s JSON response</label>
+        <textarea id="ai-output" rows="5" placeholder="Paste the complete response here"></textarea>
+        <button type="button" id="apply-output" class="secondary">Fill the form</button>
+      </details>
+      <form id="editor-form">
+        <h3 id="form-title">Product details</h3>
+        <div id="fields"></div>
+        <label for="attachments">Images or PDFs</label>
+        <input id="attachments" type="file" multiple accept="image/*,application/pdf">
+        <div id="file-list" class="file-list"></div>
+        <div class="actions">
+          <button type="submit">Save draft</button>
+          <button type="button" id="preview-draft" class="secondary">Preview</button>
+          <button type="button" id="new-draft" class="secondary">Start new</button>
+        </div>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+    <section class="panel" aria-labelledby="preview-title" id="preview-panel" hidden>
+      <h2 id="preview-title">Draft preview</h2>
+      <div id="preview-content"></div>
+    </section>
+    <section class="panel" aria-labelledby="draft-title">
+      <h2 id="draft-title">Saved drafts</h2>
+      <p>Open a draft to edit it. Export a copy to move your drafts and attachments to another device.</p>
+      <div id="draft-list"></div>
+      <div class="actions">
+        <button type="button" id="export-drafts">Export drafts</button>
+        <label class="file-button" for="import-drafts">Import drafts</label>
+        <input id="import-drafts" type="file" accept="application/json,.json" class="visually-hidden">
+      </div>
+    </section>
+  </main>
+</body>
+</html>
