@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">Product image pending</title>
+  <desc id="desc">A simple outline of a lighting aperture indicating that a product image is unavailable.</desc>
+  <rect width="480" height="360" fill="#F5F7FA"/>
+  <g fill="none" stroke="#264796" stroke-width="2">
+    <ellipse cx="240" cy="154" rx="82" ry="39"/>
+    <ellipse cx="240" cy="154" rx="65" ry="28"/>
+    <path d="M158 154v16c0 22 37 39 82 39s82-17 82-39v-16"/>
+    <path d="M175 178c15 13 38 20 65 20s50-7 65-20" stroke="#D9DEE8"/>
+  </g>
+  <text x="240" y="260" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#374151">Product image pending</text>
+</svg>

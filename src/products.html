@@ -861,7 +861,7 @@
                         <label class="absolute top-4 right-4 z-20 cursor-pointer" onclick="event.stopPropagation();">
                             <input type="checkbox" class="checkbox-circle-blue inquiry-checkbox" data-product-ref="${ref}" onchange="handleGridInquiryToggle(this, '${ref}', '${name.replace(/'/g, "\\'")}')">
                         </label>
-                        <img src="${p.image_url || p.image || 'assets/images/products/sys-01.webp'}" alt="${name}" class="w-2/3 max-w-[160px] mx-auto h-auto object-contain image-grayscale group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" onerror="this.src='assets/images/products/sys-01.webp'">
+                        <img src="${p.image_url || p.image || 'assets/images/product-image-pending.svg'}" alt="${name}" class="w-2/3 max-w-[160px] mx-auto h-auto object-contain image-grayscale group-hover:scale-110 transition-transform duration-500" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/images/product-image-pending.svg'">
                     </div>
                     <div class="flex flex-col gap-1">
                         <span class="text-[10px] text-[#134095]/90 block mb-1 font-mono">Ref. ${ref}</span>

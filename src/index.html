@@ -232,8 +232,8 @@
             }
 
             .beton-sticky-enquiry .primary {
-                justify-content: flex-start !important;
-                padding-left: 18px !important;
+                justify-content: center !important;
+                padding-left: 6px !important;
             }
         }
 
@@ -332,7 +332,7 @@
 <!-- HERO SECTION -->
 <section class="home-hero flex flex-col lg:flex-row border-b border-[var(--border-neutral)]">
 <div class="home-hero-media lg:w-2/3 relative overflow-hidden group">
-<img alt="Architectural Lighting" class="w-full h-full object-cover image-grayscale" loading="lazy" src="assets/images/site/landing-page-beton2.jpeg"/>
+<img alt="Architectural Lighting" class="w-full h-full object-cover image-grayscale" fetchpriority="high" decoding="async" src="assets/images/site/landing-page-beton2.jpeg"/>
 <div class="absolute bottom-8 left-8 text-[10px] tracking-[0.3em] uppercase text-white/80 font-medium">
                     Fig 1.0 — Linear Architectural Integration
                 </div>
@@ -357,25 +357,14 @@
 </div>
 </div>
 </section>
-<!-- MISSION OVERVIEW -->
-<section class="py-12 md:py-24 px-8 lg:px-16 border-b border-[var(--border-neutral)] flex flex-col lg:flex-row gap-16">
-<div class="lg:w-1/4">
-<span class="text-[10px] uppercase tracking-[0.4em] text-[#134095]/90">The Beton Ethos</span>
-</div>
-<div class="lg:w-3/4">
-<h2 class="text-3xl lg:text-4xl font-serif leading-snug max-w-4xl">
-                    At Beton, we believe lighting is more than illumination - it is an <em class="italic text-[#EF7F1A]">essential part of architecture</em> that shapes experiences, enhances spaces, and brings ideas to life. Our precision-engineered solutions seamlessly combine aesthetics with uncompromising performance.
-                </h2>
-</div>
-</section>
 <!-- SHOP BY SPACE -->
 <section class="home-applications border-b border-[var(--border-neutral)]">
 <div class="home-applications-intro flex border-b border-[var(--border-neutral)]">
 <div class="home-applications-label w-full lg:w-1/4 p-4 lg:p-8 border-r border-[var(--border-neutral)] flex items-end">
-<h3 class="text-[10px] uppercase tracking-[0.3em] font-semibold">Application Spheres</h3>
+<h3 class="text-[10px] uppercase tracking-[0.3em] font-semibold">Explore by application</h3>
 </div>
 <div class="home-applications-copy w-full lg:w-3/4 p-4 lg:p-8">
-<p class="text-xs text-[#134095]/90 max-w-md">Our products are designed to meet the rigorous demands of specialized environments, from residential sanctuaries to institutional benchmarks.</p>
+<p class="text-xs text-[#134095]/90 max-w-md">Find lighting for your space, from homes and offices to hospitality and healthcare.</p>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
@@ -556,57 +545,6 @@
 <div class="w-12 h-[1px] bg-neutral-900 mb-4"></div>
 <span class="text-[10px] uppercase tracking-widest font-bold">Ar. Sanjeev Mehta</span>
 <span class="text-[10px] uppercase tracking-[0.2em] text-[#134095]/90">Principal Architect, SM Studio</span>
-</div>
-</div>
-</section>
-<!-- DIGITAL RESOURCES SECTION -->
-<section class="home-products py-12 md:py-20 border-b border-[var(--border-neutral)] bg-[#fcfdfd]">
-<div class="home-section-heading px-8 lg:px-16 mb-12 flex justify-between items-baseline">
-<div>
-<h2 class="text-3xl font-serif text-[#134095]">Digital Resources</h2>
-<p class="text-xs text-gray-500 mt-1 uppercase tracking-widest font-semibold">Interactive Catalogues & Official Price Lists</p>
-</div>
-<a class="text-[10px] uppercase tracking-[0.2em] font-semibold underline-hover text-[#EF7F1A]" href="resources.html">View All Resources &rarr;</a>
-</div>
-<div class="px-8 lg:px-16 grid grid-cols-1 md:grid-cols-2 gap-8">
-<!-- Resource 1: Product Catalogue -->
-<div class="p-8 border border-[var(--border-neutral)] bg-white rounded shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between mb-4">
-<span class="px-3 py-1 bg-amber-50 text-[#EF7F1A] border border-[#EF7F1A]/30 text-[10px] font-bold tracking-wider uppercase rounded">Interactive 3D</span>
-<span class="text-xs text-gray-400 font-mono">PDF Catalog</span>
-</div>
-<h3 class="text-xl font-bold text-[#134095] mb-2">BETON Product Catalogue</h3>
-<p class="text-xs text-gray-600 leading-relaxed mb-6">Complete architectural luminaire specifications, photometric details, and mounting options in an interactive 3D flipbook.</p>
-</div>
-<div class="flex items-center gap-3 pt-4 border-t border-gray-100">
-<a href="price-list.html?file=assets/docs/BETON_Catalogue.pdf" class="flex-1 text-center py-2.5 px-4 bg-[#134095] hover:bg-[#0d2d6b] text-white text-xs font-semibold uppercase tracking-wider rounded transition-colors">
-Open Flipbook
-</a>
-<a href="assets/docs/BETON_Catalogue.pdf" download class="py-2.5 px-4 border border-gray-300 hover:border-[#EF7F1A] text-gray-700 hover:text-[#EF7F1A] text-xs font-semibold uppercase tracking-wider rounded transition-colors flex items-center gap-1">
-Download PDF
-</a>
-</div>
-</div>
-
-<!-- Resource 2: Price List -->
-<div class="p-8 border border-[var(--border-neutral)] bg-white rounded shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
-<div>
-<div class="flex items-center justify-between mb-4">
-<span class="px-3 py-1 bg-amber-50 text-[#EF7F1A] border border-[#EF7F1A]/30 text-[10px] font-bold tracking-wider uppercase rounded">Interactive 3D</span>
-<span class="text-xs text-gray-400 font-mono">Official Pricing</span>
-</div>
-<h3 class="text-xl font-bold text-[#134095] mb-2">BETON Official Price List</h3>
-<p class="text-xs text-gray-600 leading-relaxed mb-6">Full price schedule and model reference codes for commercial and residential architectural lighting systems.</p>
-</div>
-<div class="flex items-center gap-3 pt-4 border-t border-gray-100">
-<a href="price-list.html?file=assets/docs/beton-price-list.pdf" class="flex-1 text-center py-2.5 px-4 bg-[#EF7F1A] hover:bg-[#d66d12] text-white text-xs font-semibold uppercase tracking-wider rounded transition-colors">
-Open Price List
-</a>
-<a href="assets/docs/beton-price-list.pdf" download class="py-2.5 px-4 border border-gray-300 hover:border-[#EF7F1A] text-gray-700 hover:text-[#EF7F1A] text-xs font-semibold uppercase tracking-wider rounded transition-colors flex items-center gap-1">
-Download PDF
-</a>
-</div>
 </div>
 </div>
 </section>
